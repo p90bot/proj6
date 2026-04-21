@@ -1,0 +1,2135 @@
+computers and education artificial intelligence available online april published ltd
+this is an open access article underthe creativecommons licenses
+contents lists available at computers and education arti cial intelligence computers and education arti cial intelligence arti cial intelligence in computer programming education systematic literature review pisutmanorat suppawongtuarob siripenpongpaichet faculty of information and communication technology university nakhon pathom thailand keywords arti cial intelligence machine learning computer programming education systematic literature reviewthe demand for skilled programmers and the increasing complexity of coding skills have led to rise in the adoption of arti cial intelligence ai and machine learning ml technologies in computer programming education
+previous research has explored the potential of ai in aspects such as grading assignments generating feedback detecting plagiarism and identifying at risk students but thereis lack of systematic reviews focused on ai powered teaching processes in computer programming classes
+to provide more comprehensive understanding of ai and ml role in computer programming education this systematic review examines wider range of applications across the entire pedagogical process
+analyzing relevant research papers published between and this review ers an overview of ai and ml tools and techniques used in various educational contexts
+aligned with instructional design models the reviewed literatureis categorized into four key areas course design classroom implementation assessment and feedback and performance monitoring
+this systematic review not only highlights the practical tools available to instructors but also identies research trends and potential areas for future exploration in the eld of computer programming education
+introduction while computer programming is one of the foundational skills in several disciplines many learners the subject challenging
+challenges faced in introductory programming courses come from several angles natureof programming language students and instructors kadar
+while the standardization of curriculum and adoption of programming languages with simple syntax can facilitate the process of acquiring programming knowledge appropriate design of assessment rubrics for novice programmers also plays crucial role in ensuring that students not only produce functionally correct code but also adhereto appropriate code conventions mehmood
+arti cial intelligence ai refers to the reproduction of human behaviors and human intelligence such as perceiving learning and predicting in system or machine xu
+the education sector has been exploring the integration of ai technologies in performing administrative tasks assisting instructional duties and enhancing learning chen
+machine learning ml subeld of ai inherently di ers from rule based ai that requires explicit programming
+developing appropriate statistical models and algorithms ml allows machines to learn from data and provide predictions or outcomes for new corresponding author
+mail addresses pisut man student
+manorat suppawong edus
+tuarob siripen pon edus
+pongpaichet data points using the knowledge from historical data
+speci cally in the eld of education research educational data mining edm and learning analytics la have exhibited signi cant progress from ai and ml technologies
+edm focuses on the investigation and exploration of educational data to create an understanding of students and their learning environment baker yacef
+although la also employs similar techniques used in edm it is more learner focused as it aims to improve learning through data discovery clow
+as deep learning dl has gained more attention due to advancement in computational capacity such technology has been utilized in recent edm in several tasks such as natural language processing and image recognition hern ndez blancoet
+similarly kurilovas has proposed an ml based approach to personalized learning in virtual learning environments
+considerable research has been conducted regarding the applications of ai and ml in teaching computer programming courses in universities
+examples of areas whereml can be implemented in the teaching of computer programming courses are assignment grading srikant aggarwal rezende souza uchiyama takhar aggarwal singh feedback generation beck wang hoq plagiarism detection caeai received september received in revised form february accepted march computers and education artificial intelligence manorats tuarob ands pongpaichet hoq yasaswi and at risk student identi cation jamjoom liao skalka drlik veerasamy
+with high number of students enrolled in computer programming courses manual assessment of source code becomes major workload for instructors and teaching assistants
+this situation also stems from lack of personalized and meaningful feedback to students which can discourage them from revising their understanding of programming concepts
+some students may resort to submitting plagiarized work instead of learning to solve the problem on their own further hindering their knowledge and skills
+as result early identi cation of low performing students can help instructors provide additional support to students in need beforethe end of the semester
+several mlbased solutions have been studied and proposed to tackle these issues in university computer programming courses
+although therewere past review papers on similar topics they focused on particular tasks in the teaching process
+for instance kuruppu
+tharmaseelan
+and combs explored the advancement of automated source code assessment in computer programming courses to streamline grading assignment tasks which requirea signi cant amount of time and ort from instructors
+another area whereai and ml were utilized is feedback generation
+feedback plays an integral part in students learning journey as it identies how students can improve from their mistakes
+while these tools leverage both dynamic assessment and static assessment the generated feedback is not diverse restricting the way students solve the problems keuning
+besides the limited scope of the past studies the narrative of the past reviews heavily focused on researchers perspectives placingless emphasis on the views of instructors
+notably previous studies have not adequately highlighted the potential bene ts of ai and ml techniques in the classroom crucial consideration for instructors deciding whether to adopt these technologies
+while the contributions of these reviews were signi cant in the eld an end to end understanding of the utilization of ai and ml in computer programming courses can provide complete perspective for not only instructors who aim to apply ai technologies in their classrooms but also researchers who intend to broaden the capacity of ai and ml in computer programming education research
+hence this review will explorethe current frontier of ai and ml in computer programming education aiming to provide valuable insights for both researchers and instructors
+the objective of this systematic literature review is to consolidate recent research appertaining the utilization of ai and ml technologies in enhancing the teaching process of computer programming courses in higher education through the standard systematic literature review methodology
+this systematic review aims to examine how computer programming education research has been utilizing ai and ml in their literature covering the entire teaching process from constructing materials to monitoring learners performance
+this review is structured as follows
+section describes the review methodology including research questions search string speci cations and inclusion and exclusion criteria
+section explores the overall demographic of the chosen articles
+section presents comparative discussion on selected papers in different teaching processes
+section addresses the research questions through analysis derived from the systematic review
+lastly section summarizes this systematic review article and provides directions for future research
+review methodology this systematic literature review follows the preferred reporting items for systematic reviews and meta analyses prisma methods page
+the process starts with de ning the research questions
+next search strategy is developed which includes selecting databases identifying search keywords and ltering the papers that match these keywords using speci inclusion and exclusion criteria
+the nal step involves analyzing all selected articles based on their objectives methodologies strengths and limitations based on the objective of this study four research questions are raised rq which areas of ai and ml can be used to augment the teaching and learning process in computer programming courses in higher education
+rq what applications do ai and ml take in each teaching process of computer programming courses in higher education
+rq which ai and ml techniques wereused in teaching computer programming courses in higher education
+rq what bene ts can ai and ml er to both teachers and students in computer programming courses in higher education
+search strategy while it is important to consider both teachers and students in the discussion of technological tools for the classrooms this paper intends to capture advancements and tools aiming to enhance teacher capabilities in their classrooms focusing on the teaching process instead of the teaching and learning process
+in the eld of instructional design id thereare several models and frameworks proposed to aid the teachers in developing curriculum and courses
+among these models addie was frequently used in past literature because it ers instructors exibility in the instructional design task bond dirkin stefaniak xu
+although the addie model was proposed in thes an its popularity in the literaturere ects the bene ts of the model in the education research especially instructional design
+nevertheless this does not mean that other instructional design models and frameworks arenot suitable for this task
+rather the instructors have to choose the most appropriate model or framework for their situation
+to reect this proposition this study intends to be agnostic of speci instructional design models and frameworks while maintaining the dynamic of the addie model
+speci cally this study divides the teaching process of computer programming courses into four categories course design classroom implementation assessment and feedback and performance monitoring
+the course design category concerns the development of curriculum learning objectives learning activities and assessment rubrics
+the classroom implementation category covers the execution of teaching strategy content delivery classroom management and other activities related to classroom activities
+the assessment and feedback category focuses on the assessment of students ability and knowledge through exercises assignments labs exams etc
+lastly the performance monitoring category pertains to the monitoring of students behavior and progress throughout the course
+although the assessment and feedback category and the performance monitoring category often falls underthe evaluation process in the instructional design models the addie model this study makes distinction between these two categories the natureof the task
+while the assessment and feedback category concerns tasks that occur at discrete intervals tasks in the performance monitoring category involve continuous actions that provide ongoing insights into students progress and performance throughout the course duration
+after the initial identi cation of literaturefor each teaching process the course design was removed from the keyword search due to lack of su cient relevant research
+with recent advancements in large language model recent studies have attempted to exploreits application in educational settings rahman watanobe dos santos cury
+nevertheless the number of literaturein this speci area is limited since the applications of llms in education only recently emerged around two years ago after the launch of chatgpt
+discussion of relevant research on course design will be covered brie in section for the comprehensiveness of this systematic review
+search queries for classroom implementation assessment and feedback and performance monitoring were developed and used to retrieve the initial set of literaturefrom the scopus acm and ieee libraries
+search queries were designed to capturefour key elements accomputers and education artificial intelligence manorats tuarob ands pongpaichet search queries used to retrieve literatureon di erent teaching processes
+teaching process search query classroom implementation programming or code or coding or computer science or computer programming and ai or arti cial intelligence or ml or machine learning or supervised or unsupervised or deep learning or reinforcement learning or data mining or classi cation or classier or prediction or predict or learning and course or education or class or classroom or university or college and gamif or personali or adaptive or recommend or interactive or tal or technology assisted learning and improve or improving or improved or enhanc assessment and feedback programming or code or coding or computer science or computer programming and ai or arti cial intelligence or ml or machine learning or supervised or unsupervised or deep learning or reinforcement learning or data mining or classi cation or classier or prediction or predict or learning and course or education or class or classroom or university or college and automat and assess or evaluation or grade or grading or mark or feedback or hint and exercise or assignment or source code performance monitoring programming or code or coding or computer science or computer programming and ai or arti cial intelligence or ml or machine learning or supervised or unsupervised or deep learning or reinforcement learning or data mining or classi cation or classier or prediction or predict or learning and course or education or class or classroom or university or college and student and perform or learning outcome and predict or prediction or predicting or identify or identi cation or identifying or monitor or monitoring cording to the objective of this article namely computer programming arti cial intelligence and machine learning education and keywords speci to each teaching process
+with this design search queries across the teaching process were similar except for their speci keywords
+provides full search queries used in this study
+selection method this study limited the review of scholarly articles to and conference articles that were written in english and published after
+review papers posters abstracts extended abstracts and visionary papers were excluded from this study
+recall that this study aims to covera consolidated perspective on the utilization of ai and ml technologies in augmenting the teaching process of computer programming courses in higher education
+this raises the necessity to examine only articles that explore computational intelligent technologies to enhance and facilitate teaching computer programming at university levels in at least one of the teaching processes
+furthermore articles that only concerned the evaluation of existing softwareand programs werealso excluded
+keyword matched literaturefrom the previous stage was manually validated for inclusion in the next review processes
+retrieved articles wererst screened their title retaining those papers relevant to the eld of ai and computer science education in higher education and excluding those that werenot
+moreover papers shorter than four pages werealso excluded
+the remaining papers then underwent an additional round of screening based on their abstract content ensuring relevance and therefore their inclusion in the review
+while the title screening process aims to maintain recall and remove literaturethat is clearly unrelated to the scope of this review thereis also possibility of false positives in the retrieved papers
+such research may discuss ai or ml and computer science education components but does not exhibit the utilization of ai and ml in enhancing the teaching process of computer science education
+after the abstract screening only those papers that addressed the applications of ai and ml in augmenting the teaching of computer science in higher education were retained for further review
+in dept reviews and comparative analysis will be conducted on these articles that passed both title screening and abstract screening processes
+provides the full list of inclusion criteria and exclusion criteria used in this review
+selection results
+displays the number of articles in each screening stage
+the gurewas produced haddaway
+the search string constructed in section was queried on april
+the databases returned scholarly articles
+duplicates were removed from the search results
+during the title and abstract screening process papers were excluded as they did not meet the inclusion and exclusion criteria
+the remaining papers underwent full text screening where papers were excluded
+as result papers were obtained for this systematic literature review
+note that all the articles published in did not pass the aforementioned screening criteria thereforethe nal retrieved articles were published in
+after screening the papers for eligibility they were assessed for relevance to the corresponding teaching category
+initially papers were assigned the teaching process from their corresponding search string retrieved papers from the classroom implementation search string were tagged with classroom implementation
+after full text screening papers that were found to be more relevant to other teaching processes were reclassied
+although the search string was developed to retrieve articles from classroom implementation assessment and feedback and performance monitoring the retrieved articles contain papers associated with the course design process
+as result the course design process will be covered in the analysis based on these papers
+the number of papers in each teaching process is shown in
+among the articles retrieved the majority of the papers came from the united states and brazil with and papers respectively
+india and china followed brazil closely each with ten papers
+in the fth place finland has six articles relevant to the research questions
+the number of retrieved articles country is shown in
+analysis of reviewed papers
+rq
+which areas of ai and ml can be used to augment the teaching process in computer programming courses
+the rst research question of this systematic review concerns the broad area in which ai and ml methods have been proposed to support the teaching process
+as discussed in section this study divides the teaching process into four distinct stages namely course design computers and education artificial intelligence manorats tuarob ands pongpaichet
+the prisma ow diagram of the study
+the number of articles retrieved country
+computers and education artificial intelligence manorats tuarob ands pongpaichet inclusion and exclusion criteria
+inclusion criteria exclusion criteria is written in english utilizes ai ml techniques as their main methodology is conducted in computer programming class does not focus on evaluating the performance of existing softwareor platform is review paper or visionary paper is shorter than four pages is not in the eld of computer science focuses on primary education and secondary education number of papers in each category
+category number of papers course design classroom implementation assessment and feedback performance monitoring
+number of retrieved articles teaching process
+classroom implementation assessment and feedback and performance monitoring
+while the initial search string was developed to retrieve articles from the latter three categories the search result discussed in section indicated that thereare three papers concerning tasks in the course design category
+while it is obvious from the search result that the retrieved articles coverall categories it is important to explorethe result in detail to understand the research landscape of the topic
+the retrieved articles exhibited an interesting pattern
+displays the number of retrieved articles of each category between and the number of literaturewere stagnant between and
+literaturein this area experienced rapid growth between and but therewas signi cant drop in
+the growth in the literature between and was from increases in both assessment and feedback category and performance monitoring category and the new literaturein the classroom implementation category
+during these the small number of articles in is due to our data collection being limited to the period between january st and april th years literature proposed new applications of ai and ml in computer programming education such as hint generation lavbi and learning style classi cation yuso najib bin fathi re ecting the expansion of the research frontier
+one of the possible hypotheses for this signi cant drop in is the disruption posed the covid outbreak
+education researchers often conducts experiments to evaluate the impact of technological tool in the classroom
+many schools and educational institutions were closed during the pandemic and shifted their instructional mode to online instruction
+with sudden changes in instructional approach and classroom settings experiments planned beforethe pandemic cannot be conducted as these changes can ect the experiment results
+this also holds true for researchers whose aim is to compare results from di erent cohorts
+while some experiments can be conducted during the pandemic with some changes in experiment design the results from these experiments may not be comparable to the results obtained prior to the pandemic
+moreoverthis rapid transition from face to face instruction to remote learning led to the shift in research priority towards the implementation and adaptation of remote learning instead cretu ho
+however the numbers of literature recovered and caught up with the pre pandemic year in
+it is worth to mention that research prior to the drop was concentrated on performance monitoring but the research topics after further extend to assessment and feedback as well as classroom implementation as can be seen in
+the shift in the research landscape may reect the need for research regarding contemporary issues faced in the higher education sector after the pandemic
+although the research in the course design category began later than the other categories they explored the new frontier of research that past literature could not achieve due to computational capabilities
+in contrast to other categories literaturein course design was found in making them the newest research area in the eld
+with the popularization of llms in and the advancement in computational capabilities in deep learning algorithms the research community has been exploring its applications and impact in their eld of research and computer programming education is no exception
+in the past designing the course structureand course content well takes lot of ort and experience
+with these technological advancements researchers have begunto explorehow to adopt these technologies in the course design process which cannot be achieved with previous machine learning algorithms
+in recent years research in the classroom implementation category has become the largest category in the eld
+some studies have been conducted in this category in and
+after the number of literaturein this eld has grown signi cantly and consistently
+this can be observed two fold increase in compared to and another two fold increase in compared to
+researchers have explored several applications of ai and ml to facilitate teaching and learning experiences for computer programming courses
+the growing number of studies in this category reects the need to ease students learning process
+similar to the classroom implementation category assessment and feedback recently became another important area of research
+while research in the assessment and feedback category can be retrieved since computers and education artificial intelligence manorats tuarob ands pongpaichet
+number of retrieved articles mode of learning
+the number of research began to grow from in similar manner to the classroom implementation category
+assessing students understanding and knowledge is crucial step to ensurethat students are equipped with su cient knowledge and working skills for the subsequent courses
+since the process of assessing students source code can be time consuming due to di erences in coding styles and problemsolving approaches machine learning algorithms wereused to extract insights from the programs structure
+with the launch of new digital tools as well as llms such as chatgpt and gemini students can generate code easily without fully understanding the code given these tools
+as result more research on how to combat the malicious use of these technologies will play an important role in the eld as well as in the classroom
+while past literaturein the eld concentrated on the performance monitoring category only few recent studies were conducted in this area
+prior to researchers were interested in tasks related to monitoring students performance
+moreoverthe research in this category experienced rapid expansion between and wherethe number of publications grew twofold
+however after research in performance monitoring experienced downward trend
+this could reect that topics in this category have been extensively explored and the research gap has been narrowed
+nevertheless research in the performance monitoring category has provided signi cant contributions to the eld of computer programming education identifying factors contributing to the prediction of student performance
+note that the complete discussion on the applications of ai and ml technology from every category is provided in section
+to verify the hypothesis that covid is one of the disruptions posed to the research in computer programming education the mode of learning is extracted from the retrieved articles
+initially the authors de ne modes of learning for comprehensiveness traditional blended and online
+instruction in traditional learning is given in person and learning activities aredone in person
+on the other hand every aspect of the course in online learning is conducted overthe internet
+the blended learning approach combines face to face learning with online learning usually adopting in person instruction from traditional learning and implementing digital tools like online learning
+the reason why online learning is included in this analysis is that some universities may have shifted instructional mode for some of their courses to online learning during covid to adhereto the quarantine policy
+provides summary of learning modes of the retrieved articles between thereare two observations from this gure
+first blended learning is the majority mode of learning
+this is not surprising fact as digital tools are widely implemented in computer programming courses from assignment submissions to online code editors
+second the shareof online learning in the retrieved articles is signi cantlyless than blended learning
+while it can be seen from the gurethat some research concerned online learning beforethe covid pandemic therewere only two papers regarding online learning during the outbreak between and
+however the number of publications concerning online learning increased to four papers in
+but overall online learning still takes very small portion of the eld
+to summarize the utilization of ai and ml spans all areas of teaching computer programming courses in varying proportions
+although the number of literaturewere stable between and the number of literaturegrew signi cantly between and
+before publications concentrated on the performance monitoring category
+after research in classroom implementation and assessment and feedback categories grew while research in performance monitoring experienced decline
+moreover recent research has touched upon the course design category
+while the authors hypothesize that the shift in the research landscape may be the result of the rise in online learning thereis not enough supporting evidence to verify this hypothesis
+to understand the research in more detail it is important to understand not only the area they are associated with but also their applications within each teaching process
+rq
+what applications do ai and ml take in each teaching process of computer programming courses
+as the previous research question provides high level perspective on the utilization of ai and ml in computer programming education the emphasis on this research question is given to practical applications of ai and ml that have been proposed or implemented in the classroom
+while it is crucial to realize that thereare several ways to implement this technology within the same application depending on the instructors goal as well as on available data sources the analysis for this research question will only coverthe applications in each category
+for each application the analysis is arranged type of data sources used in each study to facilitate the comparison among the obtained literature
+machine learning techniques of the articles will be presented in section
+provides summary of the application and corresponding methodology for every retrieved article
+course design in this systematic review course design involves the development of curriculum learning objectives learning activities and other activities related to the planning stage
+this category can be viewed as combination of the analysis phase the design phase and the development phase of the addie model
+the course design process helps instructors establish what success looks like for the course and how to achieve that success with the class
+good planning bene ts both instructors and learners
+instructors can use the results from this planning stage as blueprint for their course while learners can also use it as reference for what to expect from the course
+labor market alignmentit is important to recognize what the industry demands for students with computer programming skills if the course intends to prepare students to work in the industry
+however grasping the understanding of the industry demand can be complex process as these needs can change quickly due to technological change and di erent roles may requiredi erent skills from their applicants
+to the small number of articles in is due to our data collection being limited to the period between january st and april th
+computers and education artificial intelligence manorats tuarob ands pongpaichet summary of the retrieved articles applications
+category application number of papers references course design labor market alignment chang
+lesson plan development rahman and watanobe curriculum mapping sengupta and das classroom implementationcontent personalization huang
+rathoreet
+zhao huang
+troussas
+wu
+adewale
+exercise recommendation rahman
+pereira
+yoshimura
+pereira
+liu
+virtual assistant hobert saini
+dos santos and cury huang question generation thomas
+sarsa
+speth
+doughty
+di cult concept identi cation behera
+li
+gami cation krouska
+problem categorization pereira
+forum thread recommendation plaza
+self re ection anwar
+assessment and feedbackassignment grading stankov
+vujo evi jani
+barbosa
+rezende souza
+wong
+luca and chen angelovski
+qin
+verma
+sarsa
+ainapureet
+acuna and bansal matsrostefano and sciarrone arhandi
+ricojuan
+feedback generation mcbroom
+lobanov
+rubio manzano
+malik
+duong
+bahrehvar and moshirpour heo
+source code error detection mo ina
+gupta
+koutcheme
+suspicious activity detection saoban and rimcharoen demidova
+freiremor challenging concept identi cation liu
+kerschbaumer
+hint generation lavbi
+roest
+code completion terada and watanobe typing pattern classi cation longi
+metacognition level classi cation beck
+performance monitoringacademic performance prediction anthony and raney alzoubi
+aziz
+yoo and kim krishna kishoreet
+navrat and tvarozek carter
+leinonen
+wang
+kumar
+chiheb
+guerrero higueras
+ulloa cazarez
+anand
+tanuar
+sheshadri
+raju
+matetic qu
+khan
+edwards
+khan
+pereira
+sagala
+farghaly and el kafrawy at risk student identi cation singh
+petkovic
+ochoa costa
+azcona and smeaton richards and hunt erickson shrestha and pokharel buschetto macarini
+veerasamy
+nabil
+arakawa
+au
+quille
+vives
+dropout prediction pereira
+naseem
+triayudi
+knowledge tracing jiang
+kantharaju
+liu
+student behavior classi cation mcbroom
+poon chen
+learning style classi cation yuso and najib bin fathi karagiannis and satratzemi feklistova
+student competency classi cation somasundaram
+silva
+teamwork style identi cation gitinabard
+tackle these issues machine learning can be employed to extract skills the skills required the employers
+chang
+explored and proposed skill extraction algorithm to skills required employers
+firstly the authors constructed category of skills using self reported skills from university students on job hunting website
+then the algorithm takes phrases from the online job posting and classies whether the phrases contain the coded skill or not
+this algorithm leverages the natural language processing technique to analyze linguistic pattern in the job posting phrases and utilized machine learning model to classify the phrase into skill or non skill
+lastly cross sector and within sector analyses were conducted to identify skills required for di erent professions
+the study found mismatch between the skills students acquired from the course and skills required the employers chang
+with better understanding of the current skills demanded the industry higher education institutions and instructors can integrate these understandings in their lesson plan to ensure better alignment between the curriculum and the industry needs
+lesson plan development while developing the lesson plan is crucial step for instructors as it lays out what content will be covered and how will it be delivered it can be time consuming process if the instructor has to start from scratch with little to no assistance
+this is especially true for instructors who have to teach course they have never taught beforeand for inexperienced instructors who may need guidance computers and education artificial intelligence manorats tuarob ands pongpaichet in crafting appropriate lesson plan for their course
+with the increasing popularity of llms especially chatgpt its applicability in educational settings has been explored in rahman and watanobe
+the study evaluated chatgpts capabilities in computer programming education in several aspects including but not limited to developing lesson plans generating solutions to programming exercises and providing explanations for the code
+speci cally the study gave several prompts in several areas to chatgpt and evaluate its responses
+the authors also explored its capabilities in assisting the learning of computer programming asking chatgpt to explain programming concepts generate solution code and check errors from source code
+furthermorea survey on how chatgpt can support programming learning and teaching has been conducted
+the survey results showed that both students and teachers were satised with the supports and sugestions provided chatgpt
+moreoveran experiment has been conducted to evaluate chatgpts capabilities in real classroom settings
+the result showed that chatgpt can generate approximately of correct code rahman watanobe
+however the authors also highlighted potential threats and risks from utilizing llms in the classroom that researchers and practitioners should take into consideration such as the integrity of the assignments reliance on generative ai tools and development of critical thinking and problem solving skill
+curriculum mappinganother important element in the course design process is the alignment between the course and the program of study
+in outcome based education obe curriculum mapping is an important process for instructors and course coordinators as it helps align the course objective with the programs objectives
+this process is often conducted mapping the course outcomes co with the corresponding program outcomes po
+with the absence of clear guidelines on this mapping combined with the large volume of data that needs to be processed the co po mapping process is considered to be complex task even for experienced faculties
+as result machine learning technique can be applied to streamline the process of curriculum mapping
+sengupta and das proposed an automated approach to the mapping of course outcomes and program outcomes with modern natural language processing techniques
+in this study the dataset comes from the curricula of bachelor level computer science and engineering programs from several indian universities
+the study compared the performance between traditional machine learning models with conventional features obtained from tf idf word vec and stacked tfidf and word vec with principal component analysis pca and deep learning models with bert based embeddings
+while the best traditional models with conventional features achieved the average microf scoreof all deep learning models exhibited stronger performance with roberta giving the highest scoreof
+creating the course structureand content especially for introductory courses is crucial task for instructors
+with careful design instructors can create blueprint of what students should expect to gain after completing the course
+while ai and ml can assist in aligning the curriculum with the job market instructors need to put these well crafted plans into action to ensurethe success of the course
+while having plan is good starting point implementing the plan is what brings it to life
+classroom implementation although several actions and tasks fall underthe de nition of classroom implementation the common goal of this teaching process is to deliver course content and nurture necessary skills to ensurethat students are meeting the learning objectives set in the course design stage
+hence tasks in the classroom implementation process emphasize execution morethan other teaching processes
+because each student is unique thereis no universal classroom approach that can ensure every student achieves the desired learning outcomes
+content personalization among the obtained literature content personalization has the largest sharein the classroom implemen tation category
+with technological advancement personalized learning has become more feasible and in turn more popular
+tailoring instructions to students preferences and needs can enhance their strengths while tackling their weaknesses
+since personalized learning spans across wide range of dimensions several applications of ai and ml within personalized learning are presented in this category starting with personalized content
+based on the obtained result literature leveraging ai and ml technologies in content personalization began after
+some of these literature developed personalized learning platform which is bene cial for beginner programmers
+for instance rathoreet
+developed personalized learning platform for programming courses
+the platform consists of four sub systems namely material recommender programming section ai chatbot and information database
+material recommendation module and ai chatbot to answer students queries were implemented in the system to promote personalization
+student knowledge was assessed with quizzes and relevant materials will be recommended to the students based on their knowledge
+after the students nish reviewing the study materials they will move on to complete programming exercises as well as quizzes to update their pro le in the system
+similarly huang
+proposed an intelligent teaching system for object oriented programming in python course
+student progress and data are collected throughout the course and an ai chatbot was implemented to support students queries
+student progress is used to design personalized teaching plan for the instructor
+the proposed system was implemented in the classroom and found to be ective in stimulating students interest in learning python programming
+another approach to utilize students skills in content personalization is to compare their skills with other students using collaborative ltering algorithm
+zhao developed an adaptive learning question bank system for java programming courses
+this system uses collaborative ltering recommendation algorithm to provide personalized test exercises tailored to each students learning progress
+the goal is to enhance learning ciency and improve student academic performance while also serving as reference for other adaptive learning systems based on personalized recommendations
+students rating was collected and similarity among students based on this rating was conducted
+then recommendation was generated based on collaborative ltering algorithm
+other ltering algorithms have also been used as seen in huang
+the study employed the content based ltering algorithm to recommend video materials based on their pro les
+the proposed system used self administered sequential probability ratio test sprt to collect data about students perception of their own ability after the lecture
+this self examination and student online learning behavior areused to classify students learning outcome
+the videos arethen recommended based on predicted students learning outcomes
+recently other literaturehave explored other techniques beyond ltering algorithms
+for instance troussas
+constructed knowledge graph using students prior knowledge their learning style and their current learning goal
+this knowledge graph consists of two types of nodes namely learners and educational entities
+associated contextual attributes of learners were assigned to give further contexts to the recommendation algorithm
+to develop recommendation from the knowledge graph learners and educational entities were represented as vectors and cosine similarity was computed
+adewale
+explored how to incorporate students learning styles into the content personalization
+the authors proposed design of an adaptive ubiquitous learning system leveraging bayesian network
+initially learning style of the students were extracted from the index of learning style ils questionnaire
+na ve bayes classier was used to classify the learning styles throughout the course and update the student learning styles accordingly
+since the learning style is used to infer appropriate learning path for students with di erent learning styles students who change their learning styles during the course will need di erent learning path
+computers and education artificial intelligence manorats tuarob ands pongpaichet some literaturehas incorporated theories from education into their work
+wu
+explored the power of llms to generate content for programming courses based on the constructivism learning theory and cognitive load theory
+the proposed system consists of ve parts programming learning program personalized learning context programming learning chain of thought real time interaction and assessment and feedback
+after implementing this model in the classroom the proposed model was found to be ective in raising students interest in learning computer programming
+while the emphasis of the study is in the design of the intelligent system using educational theories as foundations for the study serve as bridge between computer science and education
+exercise recommendation exercise recommendation is another element of personalized learning
+since programming skill is acquired through practice programming students should spend time with exercises to improve their understanding of programming concepts and critical thinking skill
+however it is possible that students may face with questions that aretoo challenging for them which can discourage them from continue learning about programming
+thus recommending appropriate exercises to the students can facilitate their learning process identifying programming questions that are appropriate for students skill level
+thereare several ways to tackle this application as can be seen the following literature
+for instance rahman
+developed rule based online judge oj recommender system wherethe recommendations are based on students knowledge which is determined clustering algorithm
+the system rst scored the submitted program and clustered these programs to understand association rules between each clusters
+the resulting association rules then can be used as supporting evidence for instructors to adjust the di culty of the programming exercises in the future
+moving away from rule based system pereira
+developed behavior based recommender system brs to perform prescriptive analytics on students information and recommend exercises
+this study emphasized the importance of students orts as can be extracted from students logs and source codes into several features such as the number of attempts and the average number of lines of codes
+the system will recommend problems which require similar orts from the students
+the students were satised with the recommendations provided the brs as opposed to the random recommendations
+the system exhibited the potential to support computer programming courses that use programming online judge poj
+however the brs system did not take students previous knowledge into account and only used students orts in their recommendations
+similarly pereira
+also leveraged students orts in their recommender system
+the authors developed hybrid human ai recommender system wherethe instructor helps validate the equivalence between the target problem and the recommended problem
+the system the recommended problem was evaluated based on the time student took to solve the question the ort required the students and the hit rate
+the hit rate is the ratio of correct solutions and the number of attempts
+if the recommended problem and the target problem have similar in every dimensions they aresaid to be equivalent
+the experiment showed that the proposed recommender system could provide programming problems compatible with human selected questions
+yoshimura
+took di erent approach from the previous studies
+the authors designed waseda online judge recommender wojr using waseda universitys oj database to help students that cannot solve programming exercises
+the wojr system computes similarity scores between model answers with students submissions and returns problems with similar model answers to the students so they can practice their programming skills on similar problems
+tf idf and jplag wereused as similarity metrics in this study because tf idf measures the similarity of token sequences while jplag considers the structural similarity between source codes
+the wojr was found to increase the percentage of students who correctly answered every problem
+similarly liu
+proposed an architectureto capture student behavior and learning patterns from their source code and use these insights to recommend programming exercises
+the authors developed programming exercise recommender with learning style pers to recommend programming exercises considering students learning styles and preferences
+embeddings were performed on both exercise problem and student source code in order to comparethe di erence between the two
+the resulting embeddings wereused to update the latent states representing student learning style
+these learning style werethen used to recommend programming exercises for the students
+the pers was evaluated on four public datasets and was found to yield better performance than pedagogical methods and sequential methods liu
+virtual assistantsince computer programming concepts and exercises can be abstract and complex students may seek additional assistance and guidance in the early stages of learning
+however with very high student to teacher ratio it can be di cult for the instructor to provide su cient support to these students
+this means that it may take long time before students can get the response from the instructor
+one way to overcome this issue is to utilize virtual assistant that can provide support to the students almost instantaneously
+one of the key characteristics of the virtual assistant is that virtual assistant can hold conversation with the student using natural language that the students can understand easily and the literature regarding this application often seeks to expand this capability to optimize students experience with the virtual assistant
+it is not unexpected that early research in virtual assistant employed traditional natural language processing techniques
+hobert developed chatbot based learning system for introductory programming courses
+the design of this system followed the design process from understanding students and instructors pain points to developing design principles
+the chatbot can recognize students intentions and generate answers to open ended questions with the nlp js library
+the system was then evaluated based on its usefulness ease of use and practicality
+the results showed satisfactory results in all dimensions
+saini
+proposed framework called modbud to help teach model driven engineering mde
+modbud come with two modes namely educators mode and student mode
+with modbud instructors can use the bot to help create model or provide advice to improve the model and students can use the bot to provide feedback on their model submissions and examples of the model
+while the high level architectureof modbud is similar to other chatbot with user interface dialogue management and database the dialogue management of modbud contains several components that help modbud understand user queries and generate appropriate responses
+speci cally modbud leveraged dependency parsing algorithms to process user queries and to form responses extracting relevant information from its knowledge base
+with recent advancements in llms literatureon virtual assistant has been incorporating llms in their architecture
+with its capabilities to generate coherent sentences it is natural to leverage llms in virtual assistant application
+dos santos and cury studied the ectiveness of chatgpt as virtual peer in peer for peer instruction setting
+speci cally the study divided students into small groups wheresome groups will have chatgpt as their member
+throughout the course students can interact with their group members such as asking for clari cations of programming concept or asking for helping debugging the code
+student performance and feedback for each group was collected via pretest post test programming assignments and student survey
+the result from this experiment indicated that students with chatgpt as virtual peer performed better in programming exercises and had better skills and conceptual understanding
+however the long term effect of ai on peer instruction was not investigated and the experiment was conducted in only one course which th results may not generalize to other courses
+besides chatgpt other pre trained has also been employed researchers in developing virtual assistant
+huang leveraged bert to design an intelligent system for sevcomputers and education artificial intelligence manorats tuarob ands pongpaichet eral university level courses including computer programming called yona
+the system consists of modules namely intelligent module tutor recommend and match module tutor system module and forum module
+bert was utilized in the intelligent module to take user queries and generate corresponding response
+students can post the question to the system and the answers will be automatically generated and provided to them
+the system was deployed as pilot project and evaluated time taken to answer the query and user satisfaction
+overall yona can resolved of users problems with average response time of seconds
+while these two studies incorporated llms in di erent way the capability of llms in understanding and generating texts were clearly highlighted in both studies
+question generation while the aforementioned applications in classroom implementation process centered around students some studies have investigated how to leverage ai and ml to facilitate instructors executing their lesson plan
+crafting appropriate programming questions can be time consuming for instructors as they have to adapt the problems to the learning objectives of their course
+while some inspirations can be drawn from past exercises and from other resources it still takes time to research and look for appropriate questions
+generating questions in computer programming courses is another area that has been advanced llms in recent years
+beforethe rise of llms thomas
+proposed model to generate java programming questions based on the instructors input
+the instructor can specify the topic of the question as well as the di culty of the question in the input
+the model was designed to generate questions regarding conditionals loops and arrays
+the model leveraged the stochastic tree based generation algorithm in the question generation process
+the proposed model can generate multiple choice program tracing questions at the desired di culty with distractors incorrect but plausible answers
+the system was evaluated students regarding the usefulness of the questions generated
+students found the system to helped with their exam as well as helped with their understanding of java programming language
+as the power of llms is being realized several studies have explored how to integrate llms into the question generation pipeline
+following the launch of chatgpt sarsa
+explored the integration of openai codex to generate programming exercises corresponding solutions and explanations
+the openai codex is generative model used in generating code and code related texts
+the generated exercises solutions and feedback were evaluated for its correctness and clarity
+while the majority of the exercises created codex werehigh quality their explanations of the code contain some inaccuracies
+however the faulty explanations did not contain major mistakes and could be xed the instructor
+overall this was one of the rst attempts in leveraging the power of contemporary technology in question generation
+while openai codex is specialized model for code and programming other researchers have explored the capabilities of more general model namely chatgpt in generating programming questions
+speth
+explored the ectiveness of chatgpt in generating java programming exercises in classroom settings
+the instructor rst reviews the exercise generated chatgpt and can choose to accept the exercise as is or reject the exercise and let chatgpt generate the exercise again
+the nal set of exercises was given to students to solve and feedback was collected
+the majority of students felt that the exercises structureand di culty level were suitable and most did not realize it was created chatgpt
+this result re ected the capability of general purpose language model in performing tasks that they arenot speci cally ne tuned for
+with the recent release of chatgpt doughty
+integrated chatgpt in their automatic multiplechoice questions mcqs generation pipeline in python programming course
+not only this study di ered from the previous ones experimenting with the newer model they also experimented with di erent style of prompts
+speci cally the prompts used in this study contains the high level context as well as the corresponding learning objectives of the learning module
+contexts given to the chatgpt included the prin ciples of designing mcqs the de nition of blooms taxonomy course description desired question type and examples and the desired format of the output
+this was done to ensurethat the generated questions are consistent with the learning objectives the instructors aim to achieve with these questions
+ai generated questions were found to be of similar quality to questions from the instructors and those questions closely aligned with the learning objectives morethan those generated humans
+other applications beyond the above categories several studies have explored the capabilities of machine learning in other applications under classroom implementation
+while thereare few studies focusing on these topics the application proposed these studies can have signi cant impact in the classroom and students learning journey
+for instance krouska
+integrated gami cation with tutoring developing mobile game based learning mgbl application for computer programming
+players will compete with each other on adaptive quiz testing their knowledge in computer programming
+the system will recommend players with comparable competitors based on their learning modality previous knowledge current knowledge and their misconceptions from previous quizzes
+the system was found to be satisfactory from both student and instructor perspectives highlighting the ectiveness of the competitor recommendation engine
+one bene of face to face instruction is that it is possible for instructors to observe student nonverbal behaviors to identify which students may struggle with the class
+behera
+further explored this opportunity developing an automatic non verbal behavior detection system from video
+the study recorded students facial expression and hand overface hof gestures throughout the lectureand exerciser period
+then hof gestures head movement and other facial features were extracted from these video
+the result showed that therewas signi cant increase of hof gestures when the di culty of the exercise increase
+the result of this study highlights the importance of understanding students body language to ensure student engagement and intervene when students need further assistance
+doing exercises is an integral part of learning especially in computer programming where students are expected to complete several programming exercises to develop familiarity with the language as well as develop their problem solving skills
+however beginners may can get overwhelmed with these exercises as some problems may be too challenging for their skill level
+pereira
+proposed an algorithm to predict topics of programming online judge poj using random forest model with word vec and contextual paraphrase with scoreof approximately
+the algorithm takes the string of problem instruction and outputs its corresponding category
+this algorithm can be used to assist self directed programming learners to navigate through their learning journey selecting problems that are appropriate for their learning goals
+moving beyond lectureand exercises discussion forum is great place to understand how students learn
+li
+investigated the online discussion forum from the chinese university mooc platform to understand how students interact with each other
+the algorithm can extract students use the platform such as provide de nitions describe facts or describe the relationship between methods
+moreover another algorithm was implemented to extract students sentiment in the discussion forum
+the results from these algorithms serve as supporting evidence for instructors and other relevant stakeholders to adjust the learning module and exercises
+similarly plaza
+also investigated the discussion forum data
+however this study focused on developing forum thread recommender so students can see who have asked similar questions in the forum and can contribute or ask for further clari cations
+the author developed content based recommender based on students queries
+the study experimented with several feature representation techniques namely bag of words bag of key phrases and embeddings
+bag of key computers and education artificial intelligence manorats tuarob ands pongpaichet phrases was found to have the best performance with precision at ve of when using relaxed criterion
+while self re ection can be great tool for students to assess themselves writing good re ection takes lot of practice
+good re ection should be objective and speci in what areas students to improve
+to facilitate the self re ection process anwar
+developed an application to calculate the speci city of the students re ection
+the standard version will only provide the level of speci city while the adaptive version also provides meaningful feedback on how to improve the self re ection the adaptive version method uses sca olding technique to help students write better re ection
+the experiment was conducted to comparethe speci city of the re ection written between these two versions of the application
+it was found that the students using the adaptive version of the application receive higher speci city scorein their re ection than the students using the standard version of the application
+this result re ected the role of using sca olding in assisting students successfully performing speciic tasks
+translating learning objectives and lesson plans into actionable plans and executing those plans in the classroom is how instructors deliver course content and knowledge to students
+although ai has proved bene cial in completing these tasks it is also crucial to assess students understanding and skills based on the delivered content
+without appropriate assessment tools instructors cannot measure students knowledge and may miss opportunities to revise their strategy for the remaining portion of the course
+assessment and feedback although assessment and feedback play pivotal role in the computer programming course it also takes lot of the instructors time and ort to perform these tasks ectively and meaningfully
+furthermore these learning evaluation processes can provide useful insights for the instructors on students understanding of technical concepts and their room for improvement
+with an increasing number of students enrolled in computer programming courses performing these tasks ectively is becoming moredi cult for instructors
+this raises the need for new tools and methods that can assist instructors in assessing students as well as providing meaningful feedback
+assignment gradinggrading computer programming assignments can be done comparing the programs output of the submitted program with the expected output or investigating the source code to check the programs syntax code quality as well as compilability
+the former approach is called dynamic assessment which is usually done creating several unit tests the latter is called static assessment
+since the automated assessment system can produce false positive results and false negative results several studies proposed semiautomatic assessment system wheresome processes are automated and some processes are still handled the instructor
+one approach to semiautomatic assessment is to automatically select programs that need instructors reassessment clustering every submissions for further analyses
+stankov
+developed semiautomatic assessment tool called emax which can cluster source code that received weak scorefrom an automated grading system
+the submissions wererst parsed into trees then hand crafted features were extracted from these parse trees
+the clustering algorithm takes vectors of program features and provide clusters as output
+they found that clustering programs based on their characteristics can be used to assess whether the program likely embodies good implementation or an approximately ective algorithm for the given problem
+programs that did not pass all the test cases but wereput in the same cluster as the programs that pass all the test cases will be reassessed the instructor
+angelovski
+addressed the inability to handle uncompilable code of emax and developed an improved application named demax
+in contrast to the emax wherethe program takes parsed trees of the programs as input the demax takes source code as input and conducts static analysis on the source code
+the application still represented the programs as attribute vec tors and utilized clusters of source code to distinguish submissions that may requirean instructors manual inspection submissions that are uncompilable but the programs structureis similar to the correct solution
+in similar manner barbosa
+also clustered students source code to group similar programs together for instructors to evaluate
+the study conducted an experiment to comparethe evaluation result of the clustering approach with the evaluation from the specialists
+the proposed method was found to provide higher agreement than that obtained between the experts with cohens kappa of
+vujo evi jani
+expanded the data sources for assessment combining automated testing results softwareveri cation and program similarity to predict the submissions score
+since the use of dynamic assessment alone cannot ensure functional correctness of program or the absence of bugs softwareveri cation and program similarity were employed to solve this issue
+final assessment scorewas linear combination between the results from these three measures
+multiple linear regression was used to estimate the weight corresponding to each measure
+verma
+extended the similarity measurement comparing the computed similarity with the perceived similarity the instructor
+in doing so the system can map the predicted scoreto the scores that are computed using the rubric
+the proposed method used support vector machines svm to learn appropriate scaling factors for di erent levels of similarity the system
+the mean absolute error of the proposed system were below for all seven types of programs that were tested
+arhandi
+proposed system that rst computes the similarity score between the submission and every reference solution
+if the answer passed the threshold it will be run against the reference solution with the highest similarity to see if the result is the same
+ainapureet
+integrated both dynamic assessment and static assessment in the grading model considering the results of unit testings time complexity space complexity program errors and source code features such as coding styles and readability
+these features were extracted from the source code and scoring was calculated based on existing rubric
+random forest classier was then trained on these data to predict scores for the other submissions
+incorporating other features beyond the results of the test cases the predicted grade can serve as more meaningful metric for the students
+sarsa
+proposed sequence to automatically grade student submission where machine learning is used to predict the existence of the problem in the source code
+if the submission is the new version that has never been tested before static analysis will be conducted to ensurethe program can execute
+then machine learning model will use the features generated from the static analysis to predict whether the submission has any problem
+if the model can detect no problem the submission will be ran against test cases to calculate the score
+instead of parsing source code into abstract syntax trees many studies have investigated other representation technique in assignment grading mainly embedding technique
+the grading model proposed rezende souza
+takes source code as input and creates corresponding embedding for the program using skip gram
+then convolutional neural network cnn is employed to classify the embeddings into letter grades from to
+the proposed system can output possible letter grades from to with accuracy
+similarly matsrostefano and sciarrone also employed embedding techniques on students source code before ranking them based on similarity with the teachers code
+instead of using skip gram the study employed doc vec to embed the source code
+then dimensionality reduction was performed through principal component analysis pca in order to similarity with the instructor solution using euclidean distance
+the programs arethen ranked based on the distance and the programs with better ranking will receive better score
+the method proposed qin
+used the encoder decoder model with attention layer to perform assignment grading
+the system both semantic features extracted from the source code and the result from the black box testing to computers and education artificial intelligence manorats tuarob ands pongpaichet provide grades for students
+the semantic features were extracted using neural code comprehension ncc model
+the result from the encoderdecoder model will be concatenated with the result from the black box testing then it will be passed through softmax function to calculate the resulting grade
+while summative assessment is dominant in assignment grading formative assessment is also helpful in assessing students ability
+acuna and bansal leveraged student activity trace from an automated assessment system to conduct formative assessment on the student source code
+the study extracted the number of test cases passed for each submission to construct student action graph sag which is similar to markov chain but without the independence assumption and to calculate fragility scorefs which can identify the parts of the assignment that the students challenging
+students submissions were clustered then the sag for each cluster was constructed and the fs for each cluster was calculated
+this attempt in formative assessment opens the door for in depth assessment that summative assessment cannot capture
+students behavior extracted from the online judge oj system can also be used to assess their submission
+ricojuan
+integrated multi instance learning traditional machine learning and explainable ai to predict whether the student submission pass or fail the online judge oj system based on their behavioral pattern extracted from oj activities
+the proposed method utilizes bags of elements wherethe bag is labeled positive if at least one element in the bag is positive and is labeled negative otherwise
+post hoc explanations are implemented to provide explanation for the predicted result
+besides the aforementioned methods other techniques have also been discussed in the literature regarding assignment grading
+wong
+developed machine learning algorithm to extract matching rules from hierarchical program output structure hipos
+the proposed algorithm can generate matching rules for both token level and block level
+the resulting matching rules can be used to identify di erent types of acceptable program output
+explainable ai was used luca and chen to develop the visual iot robotics programming language environment viple
+the proposed framework integrates modied version of calculus and hoare logic to perform program veri cation and rules from the solution les
+the system can perform automated assessment of student code and provide grade for them
+feedback generation another application of machine learning in the assessment and feedback process is feedback generation
+while the grade received can reect students ability grade alone is not suf cient to let students understand what they did well and what they can improve
+this issue is present in programming course where programming tutor is employed with automated test cases
+students may ways to solve their program just to pass the prede ned test cases without xing the program to work as intended
+mcbroom
+proposed method to cluster student submissions based on their functionality assisting the instructor to identify common mistakes in student submissions
+interaction graph and sequential pattern mining werealso employed to understand how students respond to the test case results given the tutoring system
+another issue related to providing feedback is that manually providing feedback can be time consuming
+as such automated generation of feedback has been explored in the obtained literature
+extracting the structural similarity of the source code can be used to facilitate the feedback generation process
+for instance lobanov
+clustered incorrect solutions to identify frequent errors made students and used these errors to identify errors in new submissions
+the only step that requires expert intervention is the labeling step after the clustering step
+utilizing both unsupervised learning in clustering frequent errors and supervised learning in classifying error types for new submission this reduces the time needed to analyze the source code from the rst step
+understanding error type alone may not be enough to guide students in the right direction formative feedback that su ciently provide suggestions for the students aremore appropriate
+duong
+developed web based tool called ap coach which can compute structural similarities between students submissions and reference solutions
+ap coach is able to generate formative feedback comparing student submissions with multiple reference solutions and generate feedback and pseudocode from the most similar reference solution
+this can encourage
+the pseudogen was found to perform better than denigma in automatically generating pseudocode with accuracy
+similarly bahrehvar and moshirpour extracted the data ow from source code parsing the source code to abstract syntax tree ast and identify variable sequence as well as variable relations in the ast
+the similarity metric was calculated graphcodebert pre trained model for programming languages
+feedback will be provided to students if the similarity score falls below the acceptance threshold
+although feedback helps students understand how they can improve on speci exercise it cannot provide comprehensive pro le of the students
+rubio manzano
+proposed method to extract linguistic descriptions and execution traces to generate personalized behavior pro les
+this approach can provide tailored feedback on algorithm implementation which help not only students to understand their mistakes but also instructors to gain deeper understanding of their students
+malik
+incorporated an approach called neural approximate parsing with generative grading gg nap in their feedback system to predict student decisions based on given solution enabling detailed automated feedback
+the proposed method rst models the student cognition using student decision process sdp and idea text and then uses this cognitive model to infer feedback from student submissions
+the generated feedback can highlight the part from the student submission that is the root cause to their misunderstanding
+previously feedback was generated based on other reference submissions
+recently literaturehas explored an approach to generate feedback without the reference program
+heo
+developed transformer based feedback generation system called referent leveraging transfer learning to generate feedback without reference program
+the proposed method for feedback generation will rst localize the bugs in the programs then generate appropriate feedback
+the author rst developed pre trained model for feedback generation from open source repositories
+assignment submission data was then fed to this pre trained model to train the model to generate the feedback
+the model takes string of student submission as inputs without considering the program structureand other abstract information
+the experiment showed that referent can generate feedback for morethan for incorrect programs without reference
+source code error detectionas novice programmers tend to make mistakes in their programs enhancing the ability to detect errors in their source code can help streamline the assessment process
+while the instructor may be able to manually catch these errors it can be time consuming process when the class is large
+mo ina
+proposed semiautomatic assessment system to classify frequent students approaches and errors in their submission and to facilitate the interaction between the instructor and the system to further enhance the classi cation
+the system takes student source code as input and transforms it to abstract syntax tree wherethe patterns in the trees areused as model attributes
+the study employed the argument based machine learning abml method where expert and the model collaboratively adjust the classi cation until the performance of the model is good enough
+the nal model achieved better accuracy that the models learned from human de ned features or from automatically extracted features
+however it is worth to mention that the abml method can take long time to reach the desirable performance because the model has to adjust based on the expert argument
+gupta
+developed neuralbuglocator to identify bugs related to failing tests without the need to execute the program
+similar to the previous study the source code was rst represented as abstract syntax trees and the trees are passed through the convolutional neural network cnn to classify whether the source code will pass the test cases or not without running computers and education artificial intelligence manorats tuarob ands pongpaichet the program
+if the program is classied as buggy bug localization will be performed to identify wherethe students should their code comparing buggy program with the correct program
+koutcheme
+extended the previous works incorporating program repair algorithms in their method
+the authors explored methods for automatic program repair to support debugging using edit distances and the rouge metric
+when the students submit buggy solutions to the system the system will runit through automated repair tools
+the resulting repair options arethen ranked based on how far each repair option is from the original code using distance measure
+several distance measures were experimented in this study string edit distance sequence dit distance and tree edit distance
+the study also investigated the performance of using nlp metrics in ranking the repair candidates instead of traditional edit distance
+the result from the experiment showed that the rouge score originally developed for evaluating the performance of machine translation task had desirable performance in evaluating and selecting repair candidate
+this study highlights the strength of nlp metrics which is the ease of interpretation
+suspicious activity detectionprogramming skill just like any other skills can only be improved through practice
+while the instructor can encourage their students to consistently practice providing several programming exercises they cannot completely prevent the students from taking shortcuts look at the solution on the internet or copy the code from their peers
+recent studies were conducted to automatically detect suspicious activities from students
+saoban and rimcharoen proposed model to identify the original copy of the source codes from the plagiarized programs
+the di culty of the plagiarism detection lies in the fact that it can be unclear which source codes is the original copy and which copies arethe plagiarized version
+the study synthetically created several plagiarized code from the solution to the programming exercises
+then similarity score between two programs and other related metrics were calculated such as the number of similar lines and the number of similar tokens
+the best performing model was decision tree which can identify the original copy with accuracy
+besides similarity score freiremor also investigated the abstract syntax trees ast of the source code in detecting plagiarism
+the authors integrated machine learning algorithms into ac an open source plagiarism detection to detect similarities between programs from the online judge system
+the source codes were represented using asts and the trees areused to calculate the similarity metrics
+besides plagiarism detection it is also helpful for instructors to identify other suspicious actions from their students looking at how they interact with the learning management system
+model developed demidova
+leveraged the messages generated from verifying students submissions in the digital teaching assistant dta to classify students into di erent types based on their behavior as well as detect suspicious students those who only interact with the dta system at the end of the semester
+the hierarchical clustering was performed to identify high level approaches the students take to complete the programming exercises
+the authors also analyzed the timing of the students submission
+if the students did not interact with the dta system at all and then submitted every exercise on the last week of the semester that student is considered suspicious
+extracted student activity features werealso clustered using dbscan to identify patterns of suspicious students and typical motivated students
+this study highlights the utilization of activity log in computational education research which contains granular details that can be extracted into meaningful insights for the instructor
+challenging concept identi cationas beginner students learn programming they often make mistakes in their code because they misunderstand some concepts memory management and pointers
+while it is possible for the instructor to gauge which concepts arechal lenging for the students it can take time and experience for the instructor to manually identify those concepts
+detecting errors in the source code also allows instructors to identify common challenges faced students in learning computer programming
+for instance liu
+extracted frequent programming errors from students submissions and compared these errors across di erent groups of students based on their performance levels
+student source code was represented using abstract syntax trees ast and were clustered dbscan algorithm
+the linter messages for each cluster were extracted and visualized through word cloud
+the resulting word cloud showed that low performing students and cient students face di erent issues in their code
+similarly kerschbaumer
+determined the importance of the concepts taught in the programming course based on errors in students source code
+the proposed framework ran ve code analysis tools on students source code to extract several code metrics
+then these metrics wereused as features of the random forest classier to classify the challenging concepts found in the source code
+since the aim of both studies in to automatically identify challenging concepts faced students feature extraction process was done through existing code analysis tool
+future research could potentially investigate alternative approaches to extract speci features from the source code that cannot be produced these tools
+hint generation while programming exercises are essential in the learning journey beginners may get stuck on these exercises because they do not know how to approach the problem
+providing hints for programming exercises can guide students to the correct answers without directly giving the answer to them encouraging them to develop problem solving skill
+traditional technique was employed lavbi
+wherea recommender system to automatically generate hints using past exercise solutions
+the systems goal is to ensurethat the students are moving in the right direction
+the proposed system employed markov decision process mdp to model students learning process
+speci cally the mdp encoded students knowledge from the submitted code and the traversal on mdp is used to identify the most appropriate hint
+naturally recent literaturehas utilized more modern method in generating hints
+roest
+explored the utilization of large language model to automatically generate hint from students source code
+the study employed openais gpt turbo model for this experiment
+the was integrated with web interface where students practice their programming skills through various exercises
+the generated hints were evaluated both the students and the experts on ten criteria spanning from correctness and usefulness of the hint to the tone of the response
+while generated hints still contain some level of misinformation the hint is personalized for each student and is also speci on what the students should do next
+while the power of llms in generating hint was exhibited in this study thereare several areas that future research can investigate further such as reducing misinformation from llms and inferring student knowledge from the hints in order to develop student model
+other applications it is clear that extracting appropriate features from student source code can streamline the process of assessing students abilities
+however the obtained literature contains some studies that took di erent angle in analyzing these data
+for instance longi
+attempted to identify students based on their typing patterns
+the study de ned three levels of typing patterns where students can have one or more levels of typing patterns
+these levels wereused to measure similarity between students using euclidean distance and the nearest neighbor classier was used to classify students in test set
+although the authors noted that the experiment results did not reach the accuracy levels of other classiers this study explored the data that not many studies had utilized before
+besides assigning grade to the source code extracting higher level representation of student knowledge from source code has been excomputers and education artificial intelligence manorats tuarob ands pongpaichet plored
+beck
+proposed method to extract metacognition level of the students from their source code looking at how the students structure their code
+speci cally the authors looked at how students use source code comment to communicate their thought process throughout the program
+meaningful comments can help students understand what the code should behave which is very useful when they come back to review their code in the future
+the multinomial logistic regression was employed to classify student source code into three categories namely unitization every line and insu cient
+it can be di cult for beginner programmers to create the correct program from scratch
+terada and watanobe explored way to help alleviate this issue developing machine learning model that can perform code completion given the source code
+the proposed method utilized long short term memory lstm network to predict within vocabulary words and pointer network to predict identiers in the source code
+the method rst normalizes the source code constructs relevant vocabulary using prede ned word groups then converts the source code into sequence
+neural language model was used to predict the next words given the sequence obtained from the preprocessing step then the switch classier was used to determine whether the predicted word is within vocabulary word or an identier
+this approach could be implement complementarily with the automatic grader to transform the source code into compilable code before garding
+it is important to note that integrating machine learning algorithms in the extraction of features from students source code helps instructors assess students understanding and provide personalized feedback better and quickly
+however the success of students in computer programming courses does not depend solely on one speci assignment
+since students performance can di er across assignments for several reasons instructors should keep track of students trajectories to support their learning to ensure their success
+the analysis of the obtained literature regarding this issue is provided in the next category
+performance monitoring monitoring students performance poses challenges and complexities to instructors that aredi erent from the assessment and feedback process
+while students academic performance and attributes such as exam scores grades and attendance are collected during their study these data points reect their past performance but not their future trajectories
+without predictive analytics instructors can only provide defensive measures for students allowing students to retake failed quizzes and exams but not preventive measures that can help students overcome their challenges before reaching major academic milestones
+while it is obvious that these tasks provide great bene ts when they are performed at the early stage of the course the main challenge lies in the lack of available data points to make accurate predictions
+this translates to the use of machine learning algorithms to extract information from di erent sources to ensure predictive power on student performance
+academic performance predictionpredicting student performance has been studied and explored extensively researchers because it helps instructors grasp the overview of their class
+course grade and gpa were commonly used metrics in this application due to availability of the data
+one of the commonly used data source in predicting academic performance is students prior academic performance speci cally grades from other courses
+anthony and raney developed model to predict students performance given grades in all other courses leveraging the fact that computer science curricula usually consist of complex prerequisite structurein the form of direct acyclic graph dag
+the authors constructed bayesian network consisting of courses from the computer science curriculum where edges representing prerequisite structure between the courses
+the proposed network wasable to predict the students grades given grade in all other courses
+since bayesian network requires independence assumption other studies have investigated how to use other methods in predicting stu dents performance instead
+krishna kishoreet
+incorporated students previous academic records attendance working nature discipline and degree of intelligence in predicting students grade in the current semester
+instead of constructing bayesian net the authors discretized the data and used these transformed data as features in the classiers
+after validating the performance of several classiers multilayer perceptron mlp was found to have the best performance with accuracy outperforming na ve bayes and decision tree
+similarly chiheb
+also discretized the grade data to be used as targets for the classier
+besides using grade as target variable the authors also included two additional target variables namely success and diploma
+both targets are binary variables where success indicating whether the students will pass or fail the speci semester while diploma indicating whether student will graduate or not
+instead of the mlp the study employed decision tree model due to its explainability
+the proposed model achieved an average accuracy of for predicting students grade
+early prediction of students outcomes using students past academic performance enables instructors to provide targeted interventions to those whose predicted result indicate they may underperform in the course
+anand
+proposed recursive clustering technique to track students performance throughout the semester and to provide assistance for students who need further assistance in their study
+the authors rst implemented means clustering to group students into three clusters using their past academic performance and current coursework results
+clusters with low performance were given tailored learning resources
+the students werere clustered after two weeks of tailored support to track students progress
+this process was repeated three times to ensurethat low performing students have moved up to better performing cluster
+after the intervention the authors predict the outcomes of the test result using linear regression
+this early prediction of students performance using their performance from previous courses were helpful in providing additional supports
+since the rst year content serves as foundation knowledge that student needs to comprehend intermediate and advanced courses in the remaining years it means that these courses are crucial in determining their nal year outcome
+based on this rationale tanuar
+proposed to use students performance in the rst semester to predict nal year gpa
+the authors collected the grades from algorithm english character building programming language concepts calculus and discrete mathematics courses taken in the very rst semester
+the authors experimented predicting students nal year gpa with generalized linear model glm deep learning model and decision tree
+the experiment showed that the deep learning model achieved the highest accuracy among the three models with accuracy
+while previous work heavily relied on previous academic performance khan
+expanded the set of attributes used in predicting students performance to students basic information and current course load
+speci cally the authors included students gender nationality sponsorship status declared major as well as number of hours registered in the current semester in the prediction model
+the study evaluated the classi cation performance between na ves bayes support vector machines svm nearest neighbors knn and decision tree
+the experiment showed that the nn classier had the best performance with accuracy
+in similar manner aziz
+also incorporated students background information such as gender race parental income level and hometown in the prediction process
+the authors employed na ve bayes classier to predict students rst semester gpa
+considering that thereis no academic records for the rst semester students demographic is the only available data source so it was used as proxies for students academic performance
+khan
+is another study that utilized students past academic performance in predicting students nal outcome
+after feature selection process students gender cgpa and scorefrom the rst test accounted for of the total grade were selected to the classi cation algorithm
+the experiment computers and education artificial intelligence manorats tuarob ands pongpaichet indicated that the decision tree achieved the best performance with accuracy in predicting students nal outcome
+while students past performance have been heavily utilized in the literatureit only re ected the outcomes from the past
+predicting students academic performance should incorporate moredata related to students behavior and ort in learning the materials
+as such kumar
+collected several behavioral attributes of the students such as time spent on social networks library usage and problem solving ciency
+the authors employed the binary regression tree model to predict students performance based on these behavioral attributes
+the proposed model was evaluated against adaboost na ve bayes rbf and decision tree
+the experiment showed that the model achieved the best performance with accuracy
+using behavioral attributes in the prediction process enabled instructors to provide actionable guidance to the students to adjust their speci behavior for better performance
+similarly raju
+not only collected students demographic information but also their number of study hours per day and internet usage per day in the proposed method
+the na ve bayes classier was built to predict students performance
+the proposed method wasable to predict students performance with accuracy
+while behavioral attributes are essential in predicting students performance manual data collection process such as survey and questionnairecan be expensive and the data may be biased
+as result literaturehave explored alternative approaches to extracting students behavior without relying on survey and questionnaire
+for instance alzoubi
+extracted students activity log from ilist an intelligent tutoring system that is used to facilitate the learning of linked lists
+the extracted activities were aggregated counting the number of each actions performed each student
+the extracted data was then used to predict students grade with logistic regression
+the proposed method can successfully predict students grade with accuracy
+similarly carter
+also collected and extracted students actions from the ide
+the study captured and modeled the students behavior with the normalized programming state model npsm
+the constructed npsm accounted for of the students nal course grade
+moreoverthe proposed method was found to be better at predicting student performance than the error quotient and watwin score
+as many higher education institutions have been implementing learning management system lms to facilitate the teaching and learning experience it is possible to extract students behavioral attributes and patterns from the data generated from the lms
+sheshadri
+extracted the interaction log from moodle and webassign for discrete mathematics course and java programming course to analyze students behavior and predict their nal grade
+it was found that the number of sessions generally increased near the assignment due dates and the exam dates indicating that students were deadline driven
+moreover failing students generally had lower actions than those who pass the class
+logistic regression decision tree and nearest neighbors were evaluated in the performance prediction task
+nearest neighbors classier was found to have the best performance in predicting nal grades for java programming with scoreof course while decision tree was the better model for discrete mathematics course with scoreof
+qu
+explored the use of mooc log data to predict student performance and mastery of knowledge points
+the authors extracted features related to assignment submission such as submission time completion duration and number of submissions that pass all test cases in the rst try
+the study formulated the problem to be multitask learning problem and employed multi layer long short term memory lstm model with mechanism for these problems
+the proposed method wasable to predict students performance with accuracy
+besides lms students interaction with the version control system was also utilized in the literatureto predict students performance
+guerrero higueras
+extracted features from students interaction with the github classroom and used them to predict students performance
+the extracted features included the total number of commits the total number of days with commit operations the average number of commit operations the number of lines of code added and the number of lines of code deleted
+the authors evaluated the prediction performance among adaptive boosting classi cation and regression tree cart nearest neighbors knn linear discriminant analysis lda logistic regression multilayer perceptron mlp na ve bayes and random forest
+the random forest classier was found to achieve the best accuracy of outperforming other classiers
+to fully leverage the behavioral attributes it is important that the prediction results are explainable
+to this tend pereira
+leveraged ne grained interaction data from an online judge system to predict and interpret student performance
+the authors analyzed several behaviors such as procrastination time spent on programming error rates and submission patterns
+the study employed xgboost algorithm to predict whether the students will pass the class or not
+the model wasable to predict students performance with average accuracy of
+moreoverthe study used the shap framework to investigate the importance of each features in the prediction result
+submitting assignments and completing exams arenot the only ways students interact with the course
+online forum is where students ask questions and share their ideas with the classmates
+literaturehas explored the use of these interactions in performance prediction task
+for instance yoo and kim attempted to predict group project performance investigating students roles in online discussion
+speci cally the authors analyzed linguistic features and participation patterns with linguistic inquiry and word count liwc and coh metrix
+support vector machines svm decision tree and na ve bayes were evaluated in classifying students into information seeking and information providing
+svm was found to be the best performing model for role classier
+moreover those with information providing behavior was found to perform better than those with information seeking behavior
+similarly ulloa cazarez
+proposed to incorporate students forum activity such as the number of times the students view the forum post messages in the forum and created the forum threads
+the study evaluated the prediction performance among genetic programming linear regression and polynomial regression
+the result showed that genetic programming was more accurate in predicting students performance using interaction log than the other models
+for some blended learning courses instructors may provide additional learning materials as videos or even provide video lectureon core concepts
+in these circumstances students interaction with video resources can be extracted and used as predictors for academic performance
+to this end matetic extracted and aggregated students actions on video lecturein programming course
+speci cally the authors count the number of views of the video lecturefor each students and included them in the set of features alongside quiz scores lab scores and lecture scores
+arti cial neural networks anns were employed to predict students nal course grade
+the model achieved accuracy in predicting course outcome
+moreoverthe authors utilized local interpretable model agnostic explanations lime method to explain the models prediction results
+the results indicated that video views although having small predictive power on nal grade can help identifying students who need additional support from the instructor
+an even ner data than interaction log that has been utilized in predicting student performance is keystroke data
+this is not an unexpected data source since students who are struggling with programming exercises may have di erent typing patterns than those who perform well
+hence typing patterns may be correlated to academic outcome of the students
+as such leinonen
+collected students keystroke data from the ide and exclude activities that change the code morethan one characters to investigate the predictive power of keystroke data on students performance in java programming course
+random forest classier was selected over bayesian network in predicting students nal exam performance
+however bayesian network outperformed random forest classier in distinguishing beginner programmers from expecomputers and education artificial intelligence manorats tuarob ands pongpaichet rienced programmers
+edwards
+extended the previous work investigating di erences in keystroke data between programming languages collecting the keystroke data for python programming course and java programming course
+the authors identied the most frequent character pairs digraphs and their average latencies
+the random forest classier was trained to predict whether the students scorewill be in the top half of the class or not
+the resulting model can predict students performance with for python course and for java course
+however the predictive power of the digraphs was small to moderate
+thus there should be further context speci ne tuning of the classi cation algorithm to improve the model performance
+while thereare several attempts to extract students behavior and underlying attributes that correlate with the academic performance some studies proposed to treat these attributes as latent attributes that cannot be directly measured
+speci cally the item response theory irt was used to model the relationship between these latent attributes and students responses to the questions
+for instance navrat and tvarozek proposed the use of irt to estimate students latent attributes with irt and to map the estimates with the nal grade
+the estimation of students latent ability relied on the correctness of the programming exercises submitted to the online learning environment
+the correctness status of every programming assignments were given to the logistic regression to estimate students latent abilities based on the problem di culty
+students werethen ranked according to the estimated latent abilities and were matched to the nal course grades
+wang
+extended the item response theory incorporating bayesian knowledge tracing bkt in predicting student performance
+instead of lab questions where students have to submit their source code to the system this study applied irt on blank lling and multiple choice questions
+the results from the irt wereused as students initial knowledge while bkt was employed to track students knowledge overtime through guess parameter slip parameter and learning rate
+the proposed method wasable to predict students performance with accuracy outperforming models that use irt and bkt separately
+besides the aforementioned data sources that have been heavily utilized in the literature recent studies have investigated additional data sources that could facilitate the prediction of students performance even further
+for instance sagala
+incorporated extracurricular activities that the students participate with students demographic and past academic performance
+the extracurricular activity features werefour binary variables indicating whether the students participate in each type of extracurricular activity or not
+this study found that logistic regression achieved the best performance with accuracy
+farghaly and el kafrawy is another study that introduced new data source in predicting students academic performance
+instead of using prior academic achievement the study employed spatial rotation test and non verbal reasoning test taken at the beginning of the semester to predict students grade at the end of the semester
+the spatial rotation test was adapted from the psvt which is spatial visualization test used to measurethe mental rotation of the items
+the non verbal reasoning test was adapted from kent universitys non verbal reasoning test where participants were asked to the next item in the series of images
+multiple linear regression was used to predict students nal outcome
+the study found that predictive model performed better when no aggregations were performed on the test scores
+at risk student identi cationidentifying low performing students at risk students has been an important task for instructors
+since advanced computer programming concepts often requires solid understanding of basic concepts students who are struggle to grasp the basic will not be able to completely understand these advanced issues
+identifying those who areat risk or need assistance instructors can provide support from the early stage to prevent confusion in the future
+basic information of students have been widely used in the literatureto predict at risk students
+singh
+and nabil
+both used students prior academic achievement in the classi cation
+singh
+investigated how students prior experience before attending the university impact their academic performance in the second year of the study
+the study incorporated students demographic parents information high school academic performance and attributes related to their study in the university such as attendance and their assignment scorein the model
+na ve bayes classier was used to predict whether students will pass or fail the course
+while nabil
+also conducted similar experiment the authors used students grade from their rst academic year instead of high school academic performance
+the study focused on the pass fail result of the data structure course because it is one of the prerequisites for other intermediate and advanced courses in computer science
+the experiment compared the classi cation performance between traditional machine learning models namely nearest neighbor knn support vector machine svm logistic regression and decision tree and deep learning models
+the experimented showed that deep neural network performed better than traditional models in identifying at risk students at the early stage of the semester with accuracy
+sometimes demographic data may not be available to the researcher due to several reasons data privacy
+university administrative data such as students course load for the semester is more accessible in some cases because it does not contain students private information
+ochoa faced the issue of data availability and decided to use students average grade from the previous courses and students course load in classifying at risk students
+in this study the author proposed multilevel clustering model to cluster students based on these two features
+an adaptation strategy was implemented to ensurethat the clustering model has high enough speci city to detect at risk students while maintain the particular size of each cluster
+brier scorewas used to measurethe performance of the clustering model where lower brier score indicate more accurate prediction
+the experimented showed that the adaptive multi level clustering model performed better than the static model
+another data source that is accessible to the instructor is exam and assignment score
+erickson collected grade from previous computer science courses scoreof the rst homework and scoreof the rst midterm exam to predict students who areat risk
+the reason why this study decided to use these data is that identifying at risk students should occur at the early stage to allow instructors to intervene early thus the classi cation should rely on little prior data to make the data collection process moree cient for the instructors
+the evaluation process compared the performance between linear regression and logistic regression where linear regression will take every attributes as inputs while logistic regression will have several variants based on the number of model inputs
+the experiment result showed that the logistic regression with only the scoreof the rst homework as input is su cient to identify at risk students early in the semester
+similarly vives
+also utilized exam scores and assignment scores alongside demographic data in predicting at risk students
+the study implemented generative adversarial network gan and synthetic monitory oversampling technique smote to handle class imbalance in the dataset
+the authors compared the classi cation performance of several traditional machine learning models and deep learning models namely deep neural network and lstm
+classi cation was done at week seven eight twelve and sixteen
+the experiment result showed that lstm with gan had the best performance with accuracy
+this study not only highlight the capabilities of early detection system but also tools for dealing with class imbalance which is common issue in at risk student identi cation task
+similar to the task of predicting student performance literaturehas explored approaches to collect and extract student behaviors from various sources
+introducing and incorporating new data sources to the model training it can provide instructors new understanding of the patterns of low performing students
+one example of new data sources is interaction log
+azcona and smeaton collected programming submissions and interaction logs from the virtual learning environment computers and education artificial intelligence manorats tuarob ands pongpaichet vle from week course to predict whether the students will pass the next laboratory exam or not
+speci cally one classier was trained each week and the target is to predict the result of the upcoming exam
+for classiers from the rst week to the sixth week their target is the result of the midterm exam while classiers from the seventh to the twelfth week will predict the result of the nal exam
+after training and validating several traditional models logistic regression was found to have the best performance
+similarly costa
+also incorporated activity log in their classi cation algorithm but they extended the classi cation to coverboth distance learning and on campus learning
+due to di erences in mode of learning di erent activities were extracted for distance learning and on campus learning
+examples of activities collected in the distance learning are participation in the discussion forum number of times the students viewing the le and the use of educational tools
+after the empirical evaluation support vector machine svm was found to outperform other classiers
+since compiling and testing are integral parts of the programming learning richards and hunt analyzed students behavior on bluej tracking their actions such as editing compiling and testing
+the authors developed the normalized programming state model npsm speci to the bluej platform that the students used
+the constructed npsm was then evaluated on real dataset
+the result showed that while the proposed model still lack in predictive abilities the proposed model can capture contexts speci to the bluej ide
+shrestha and pokharel approached this issue as both clustering task and classi cation task
+means clustering was used to group students into six clusters based on their number of clicks number of quiz attempts and number of completed activities
+instead of using binary outcome the authors formulated the classi cation problem to be multiclass classi cation instead
+speci cally the svm was trained to classify students into three groups namely high medium and low
+similarly au
+also approached this task as multi class classi cation
+the study included the activity log prior programming background and demographic information in their classi cation algorithms
+two datasets were developed to evaluate the classi cation performance
+the di erence between the two datasets is the features of activity log
+the features in the rst dataset contain ne grained action of the students while the features in the second dataset were aggregated
+the best performing model for both datasets werethe random forest
+since activity log often contains several activities recorded the system buschetto macarini
+classied the recorded activities into four dimensions namely cognitive social teaching and other
+the authors proposed that these dimensions are critical elements needed for successful computerassisted educational experience
+the authors also experimented with sets of features consisting of combination of activities from these four dimensions in classifying at risk students
+the experiment used the data from four semesters to evaluate the performance of the classi cation algorithms
+while the model performance varied among each dataset the best performing model wereable to detect at risk students in the rst week of the course with auc roc of morethan
+while it is possible to extract alarming patterns from various sources of data incorporating students perception of their own ability in the model can be bene cial
+veerasamy
+combined assignment and exam scores with two self assessment surveys results namely the problem solving inventory questionnaireand the prior programming knowledge survey intending to reect students inherent information in classifying at risk students
+the problem solving inventory psi questionnaire consists of questions measuring individual self perception of problem solving ability
+the prior programming knowledge ppk survey aims to measure students perception of their prior knowledge in programming
+in the survey the students werealso asked to put the names of the programming languages that they had learned
+the best performing model used the result from the psi questionnaireand formative assessment tasks in predicting at risk students with accuracy the issue of external validity of the classi cation algorithms in atrisk student identi cation task is prominent
+since previous studies utilized data sources that are relevant to their context or local demographics it can be di cult to implement the ndings from the literaturein other environments
+to address this gap arakawa
+proposed the framework to identify struggling students using features that are agnostic to courses and contexts
+the study collected submission information github commits for each submission and automated testing results and extracted eight features that will be used in the classi cation algorithms
+since the collected data is sequential recurrent neural network and long short term memory were employed and evaluated
+the experimented showed that wide lstm had the best performance in identifying at risk students with auc roc of
+while previous works primarily focused on individual level data such as assignments and self assessments the method proposed petkovic
+investigated the activity data from group projects instead
+the study analyzed the activity for the group projects on several measures such as time spent on meetings number of email exchanges and quality of the repository commits
+the random forest classier was employed to predict the group outcomes identifying groups that are likely to fail
+after the empirical evaluation the authors found that group dynamics and collaboration metrics were useful in predicting failing teams in the early stage of the semester
+with the increasing discussion of explainable ai literature
+quille
+highlighted the importance of explainability and transparency in educational ai models and developed the predict student success press model which designed to identify low performing students
+the proposed method used programming self cacy mathematics performance and time spent playing computer games as inputs
+decision tree was employed in this study due to its explainability
+moreover subgroup evaluation was conducted to address algorithmic biases in the model
+dropout prediction an extreme case of monitoring students academic performance is to identify dropout among students
+student attrition can be measured in university level program level and course level
+in this application feature importance plays an important role in understanding the model result
+as result tree based models wereused in the literature thanks to their explainability
+pereira
+proposed method to predict student dropout using data from the rst two weeks of the semester
+in this study dropout is de ned as having an attendance rate of less than in the introductory programming course
+five features were extracted from the online judge and wereused in predicting student dropout namely number of logical lines for each submission number of test cases passed number of test cases passed for submissions with morethan log lines number of student logins between the beginning and the end of session and keystroke latency of students
+decision tree was used to classify dropout students from these features with accuracy
+the study found that students who are committed to learning regularly solve problem sets and access the online judge system usually complete the course
+naseem
+explored student attrition prediction task at the program level
+the study collected students demographic data prior education background and nancial data from the university database and collected students interaction with the learning management system and assessment information from moodle
+the study employed the random forest classier to predict students who will dropout from the computer science programs during their rst year of study
+the classi cation result indicated that students academic performance from introductory programming courses was found to be the most important predictor for dropout in computer science students
+those students with high risk of dropout should exhibit some patterns that aredi erent from those who intend to stay
+recent study from triayudi
+proposed complete linkage dissimilarity increment distribution global cumulative score standard clg which is combination of complete linkage cl algorithm dissimilarity increcomputers and education artificial intelligence manorats tuarob ands pongpaichetment distribution did algorithm and global cumulative score standard gcss algorithm to predict dropout risk
+the study collected log data from unix commands and source code editing during the programming classes and used them for the clustering task
+after the empirical evaluation it was found that students with minimal command inputs or sudden spikes in activity weremore likely to be identied as at risk
+this indicated that detecting outlier in behavioral patterns of students can be used to identify students that need further investigation or assistance from the instructor
+knowledge tracingwhile exercises and exams were traditionally used to assess students knowledge at point in time sometimes instructors are interested in understanding the trajectory of students knowledge overtime
+knowledge tracing refers to the estimation of students knowledge overtime using historical performance
+this is relatively new eld with promising bene ts to both instructors and students because it can be used to understand students progress in the course
+one of the easiest to track students knowledge is to look at their attempts in completing the exercises since thereare clear rubric in evaluating the exercises
+jiang
+proposed an approaching index to measurethe similarity between the students intermediate submission and the perfect solution and tracked this index overtime to represent students learning path
+the approaching index is the minimum tree edit distance between students source code and the optimal solution
+the approaching index was tracked and stored in sequence for each exercise and was used as featurein predicting whether the student will successfully complete the next exercise
+the authors conducted empirical evaluation between logistic regression where approaching index sequence was aggregated into one scoreand recurrent neural network wherethe entire approaching index sequence was used as an input
+compared to other baseline models the proposed models performed well in classifying failing students and werethe only two models that wereable to correctly identifying morethan of the failing students
+kantharaju
+conducted knowledge tracing task on parallel programming educational game extracting players actions to predict students problem solving strategy trial and error single thread problem solving and multi thread problem solving
+the game was designed to help students learn and practice the concepts of parallel programming through visual representation
+real time telemetry data regarding players actions were collected throughout the level and then divided into xed size time windows for feature extraction
+then the system detect whether the player successfully apply certain skill in the level using the features extracted from the previous step as input to the classier and knowledge rules set the experts
+lastly the classi cation result the knowledge rules and skills required for the current level areused to update players knowledge
+empirical evaluation was conducted to evaluate classi cation performance of several machine learning models
+the experiment showed that tree based models have the best performance when the features do not contains the knowledge rule while na ve bayes performed the best when incorporating both action features and rules
+although previous studies explored knowledge tracing of questions or tasks that have prede ned answers liu
+expanded the knowledge tracing task to open ended questions
+open ended knowledge tracing okt consists of knowledge representation knowledge estimation and response generation
+knowledge representation focuses on converting the questions and students submissions to continuous representations
+the study utilized gpt to encode the questions and astnn to embed students submissions
+knowledge estimation on the other hand estimates students current knowledge using their past information
+this study implemented long short term memory lstm model to update students current knowledge level taking the concatenation of question embedding and submission embedding as input
+lastly response generation will predict the student code based on their estimated current knowledge level
+the base gpt was ne tuned into text to code model to predict the students code for the given question
+in essence okt uses students current knowledge extracted from previous submissions to predict their solution for the next question
+student behavior classi cationbesides students knowledge machine learning can be used to extract students behavior from different data sources
+student behavior cannot be simply measured grade or attendance since these measures arenot designed to comprehensively capture students behavior
+students behavior can span across multiple dimensions and extracting behavior from rich data source can provide insights that traditional metrics cannot
+one data source that can be used to extract students behavior is their interaction with the learning management system since it contains ne grained data that can be translated to their behavior
+mcbroom
+clustered students submission activity logs from an auto grading system into six groups and tracked the change in students behavior overtime
+features related to submissions such as percentage of early submissions percentage of late submissions and number of attempts in xing compilation errors wereused to cluster the students
+the resulting cluster criteria werethen used to track students across the semester to see if theres any evolution in the learning behavior
+the proposed method was found to be bene cial in identifying common student behavior each week
+besides submission activity behaviors can also be extracted from how students view the learning resources
+poon extracted students access patterns enabling the discovery of their behaviors which can be used as input for exam score prediction
+the author utilized the hierarchical latent tree analysis method traditionally used for topic modeling to capture occurrences of access to learning resources and group similar learning resources together
+the study also conducted empirical evaluation of the proposed method using the pattern tree as features in the academic performance task
+the experimented showed that incorporating the features extracted the proposed method the prediction model had signi cantly better performance than other baseline models
+chen
+leveraged students activity logs from python moocs to identify and predict students outcomes identify factors contributing to their outcomes and create students pro les
+the study utilized clickstream data from morethan students containing numerous actions such as play the video pause the video submit the assignment etc
+from python programming mooc
+since the clickstream data is continuous means clustering algorithm was used to discretized the time intervals and gram extraction was used to model behavioral sequences of the students
+these patterns werethen employed as features for predicting student academic performance
+the study found that some behaviors such as help seeking behaviors evaluation behaviors and study behaviors have positive relationship with academic performance
+learning style classi cationit is also possible and sometimes necessary for instructors to understand students learning styles
+learning styles describe how students handle and interpret information in learning environments
+traditionally questionnaires were employed to gather information about students learning style
+for instance yuso and najib bin fathi employed vak survey to collect students information and incorporated it with their academic performance to classify students into three learning styles visual auditory and kinaesthetic
+the authors experimented with several clustering algorithms such as means clustering dbscan and hieararchical clustering in clustering the questionnaire results
+the experimented indicated that it is possible to determine student learning styles from the data
+instead of the vak survey karagiannis and satratzemi collected student learning preference using the index of learning style ils questionnaireand incorporated the results as ground truth in the classi cation model
+patterns of behavior were extracted from moodle and several classiers were trained to classify the learning style
+experiment showed that bayesian network and decision tree can detect students learning style earlier and more accurately than other classiers
+computers and education artificial intelligence manorats tuarob ands pongpaichet besides determining which learning styles are preferred each student understanding how students react can help instructors plan interventions that are appropriate to their styles
+feklistova
+investigated how mooc learners overcome di culties in learning programming analyzing data from students who completed the mooc course
+pre course and post course questionnaires on demographics prior experience and actions taken when faced with challenging programming exercises
+the authors implemented means clustering algorithm to group these results and found that demographic had little impact on students learning strategy while prior experience in programming and web based education in uence how students solve problems
+other applications while grade is one of the commonly used metrics in education and research it may not be able to fully capture students competency in certain skills
+understanding of students programming competency can help instructors plan and adjust their content and exercises to be appropriate with the students competency throughout the course
+somasundaram
+viewed this problem as multi criteria decision making mcdm problem
+the study proposed classi cation system that can classify students into their corresponding pro ciency level in programming languages
+the analytic hierarchy process ahp was used to analyze students interaction with the integrated development environment ide
+the classi cation method takes these programming related data as input and output the expertise level that is more relevant to each student
+another approach proposed silva
+in determining students competency is to implement clustering algorithm on students source code
+in order to cluster students based on their skill level hand crafted features representing programming skills werede ned and wereused in the feature extraction process
+after performing the clustering the cluster midpoint calculation was conducted to further analyze each cluster
+another important aspect in programming is teamwork
+usually programmers work together on the same code base
+hence ability to work together is crucial for every programmer
+gitinabard
+analyzed the use of commit messages in students github repositories to investigate how students work together
+commit messages were classied into its types merge commits documentation commits bug commits test case commits etc
+teamwork style classier was trained using several features related to the commit messages such as percentage of commits for each user length of commit messages and total number of pair programming commits
+decision tree with bagging was found to have the best performance in classifying teamwork style
+this is the only study that utilized the githubs commit messages in the analysis highlighting the opportunities to incorporate this or other alternative data source in future studies when the emphasis is on students behavior
+it is worth noting two observations from this analysis
+firstly thereare numerous applications of ai and ml in teaching and learning computer programming
+examples of their applications include personalized learning virtual assistant assignment grading feedback generation academic performance prediction and at risk student identi cation
+secondly thereare notable advancements in the eld namely the investigation of new data sources and the exploration of new applications
+new data sources have been utilized to extract new information from the students video behera and log data chen
+with the advancement in computational capabilities recent literaturehas tackled how these new capabilities can be applied to new tasks such as developing lesson plans rahman watanobe as well as mapping course outcomes and program outcomes sengupta das
+rq
+which ai and ml techniques wereused in teaching computer programming courses
+this research question concerns the implementation of the applications discussed in the previous research question
+in contrast to the
+number of articles retrieved using machine learning methodology
+previous research question the focus of this research question is given to the models algorithms and related techniques proposed in the literature
+one may view this research question as an extension of the previous research question
+now that we know how ai and ml can be used in the classroom it is time to take closer look at the methodologies of the studies
+since the eld of ai and ml consists of several techniques the author categorizes the techniques into three categories namely traditional machine learning deep learning and explainable ai
+although several machine learning techniques have been used in the literatureit is not unexpected that recent literature utilized more advanced machine learning algorithms in their work rather than traditional algorithms
+as illustrated in
+while the majority of the publications utilized traditional machine learning algorithms therehave been an increasing number of scholarly articles that adopted deep learning as their main methodology
+before every obtained literature employed traditional machine learning algorithms as their methodology except for krishna kishoreet
+which employed multi layer perceptron mlp to predict students nal grade
+the use of deep learning models began in wheredeep learning model was used to predict students academic performance tanuar and perform knowledge tracing jiang
+is also the year in which new applications were proposed in the literature including but not limited to feedback generation mcbroom and knowledge tracing jiang
+moreoverthe increase usage of traditional machine learning algorithms in came from an increase in publications regarding virtual assistant hobert saini and at risk student identi cation lobanov rubio manzano
+in deep learning models which were initially employed in academic performance prediction werealso introduced in assignment grading rezende souza code completion terada watanobe and source code error detection gupta
+as discussed in section the signi cant fall in the number of obtained articles in was due to the impact of covid to the research production
+nevertheless the number of literature recovered and returned to the similar level in
+it is noteworthy that the use of deep learning models between and were similar to those the small number of articles in is due to our data collection being limited to the period between january st and april th
+computers and education artificial intelligence manorats tuarob ands pongpaichet traditional machine learning algorithms proposed in the literature
+traditional machine learning number of publications tree based models clustering algorithms natural language processing logistic regression na ve bayes classier support vector machines linear regression other in
+that is literature employed deep learning models in the assessment and feedback category and the performance monitoring category
+however literaturein began to explorethe power of deep learning models in the course design category and the classroom implementation category thanks to the introduction and popularization of large language models llms
+the discussion dedicated to the transformer based models will be covered later in this subsection
+traditional machine learning numerous traditional machine learning algorithms and models have been employed in the eld of computer programming education
+summarizes the proposed methodologies from the retrieved articles
+if the papers employed morethan one algorithm only the best algorithms are presented in this
+if the paper utilizes di erent machine learning algorithms on di erent tasks within the paper the best performing model for each task is presented in the
+while researchers have utilized several traditional machine learning algorithms in their studies tree based models clustering algorithms and natural language processing aremost employed compared to other models
+as result the discussion in this section will emphasize these three families of machine learning models
+among every traditional machine learning algorithm tree based models weremost used researchers in numerous tasks
+speci cally tree based models were often implemented to predict student performance kumar khan pereira and identify at risk students buschetto macarini ainapureet quille
+recall that both tasks were common research topics before
+this signies the importance of tree based models as main contributor to the research landscape before
+despite the shift in the research topics after tree based models remained relevant in the eld
+beyond academic performance prediction and identi cation of low performing students tree based models wereused to perform knowledge tracing kantharaju and identifying challenging concepts in programming course kerschbaumer
+moreovera tree based model has been implemented alongside transformer based models to categorize programming problems pereira
+on the other hand clustering algorithms were frequently implemented in both assessment and feedback and performance monitoring categories
+clustering algorithms such as means and expectation maximization em were utilized in grading programming assignments clustering students source code les based on program speci features stankov barbosa angelovski acuna bansal
+researchers have employed clustering algorithms on other data sets beyond source code in other tasks
+for instance students log data was clustered to classify their behavior patterns mcbroom chen
+moreover clustering algorithms werealso employed to predict student achievement anand khan and identify at risk students ochoa shrestha pokharel
+recently researchers have explored the use of natural language processing in classroom implementation and assessment and feedback categories
+according to the search result explained in section literature deep learning algorithms proposed in the literature
+deep learning technique number of publications transformer long short term memory multilayer perceptron convolutional neural network other on the utilization of natural language processing in computer programming education began in
+compared to tree based models and clustering algorithms which have been the main methodologies during it can be deduced that natural language processing is one of the prominent research methodologies in the contemporary research landscape
+the two most common implementations of natural language processing include feedback generation rubio manzano duong and virtual assistants hobert saini
+beyond these common applications recent studies have explored natural language processing in assignment grading wong arhandi as well as content personalization rathoreet huang
+traditional machine learning algorithms have been utilized past literatureand arealso being leveraged in recent studies
+this re ected the importance of these algorithms as benchmarks for new studies
+moreoverthe shift in methodology choice from tree based models and clustering algorithms to natural language processing signies the shift in the research landscape towards the understanding and the generation of natural language to aid the teaching and learning of computer programming
+deep learning with advancements in computational capabilities researchers have been implementing several deep learning models in the literature
+this is especially true for transformer based models such as chatgpt and bert
+summarizes di erent deep learning models proposed in the retrieved article in similar manner to the traditional machine learning algorithms
+based on this transformer is the most popular methodology employed in the literature
+other deep learning models long short term memory lstm multilayer perceptron mlp and convolutional neural network cnn have also been used in the literature
+researchers have shown interest in grasping the power of llms in di erent research elds and computer programming education is no exception
+tasks that traditionally cannot be performed computers are being experimented with llms
+for instance the instructor generates programming questions and questions regarding computer programming concepts which are usually done with several revisions
+sarsa
+proposed method to utilize llms in creating programming questions and corresponding code explanations
+questions generated llms such as chatgpt were found to be of high quality students speth
+beyond coding questions llms werealso experimented on generating multiple choice questions corresponding to di erent learning objectives doughty
+rahman and watanobe explored the capabilities of chatgpt in several tasks including lesson plan development programming question generation and chatbot
+these applications reect the capabilities of llms that should be further investigated to understand their potential and limitations fully
+the use of long short term memory lstm models concentrated in the performance monitoring category
+recall that major applications in performance monitoring academic performance prediction and atrisk students heavily relied on tree based models in the past
+the introduction of lstm to these topics broadens available tools and computing capabilities
+arakawa
+attempted to use lstm to identify atrisk students early in the semester
+the resulting model achieved mean auroc of greater than with just days of data on an assignment that lasted for days
+multi task multi layer lstm was used to predict computers and education artificial intelligence manorats tuarob ands pongpaichet students performance according to their log data from moocs with accuracy qu
+lstm was also proposed to perform knowledge tracing on students source code with an auc pr curve of jiang
+similar to lstm the multilayer perceptron mlp model was used in performance monitoring
+matetic developed feed forward arti cial neural network to predict students grades based on their scores and their interaction with video lectures
+while the featurefor watching video lessons provided weak support on the prediction outcome it helps to identify struggling students during the exploration process
+nabil
+wasable to identify students at risk of failing course at an early stage of the semester with accuracy
+recently liu
+proposed programming exercise recommender system that keeps track of students behavior and knowledge and then recommends appropriate exercises for the students
+convolutional neural network cnn has been applied to extract information from various sources
+for instance rezende souza
+implemented cnn to grade students submissions with accuracy
+on the other hand gupta
+developed neuralbuglocator cnn based system that can localize bugs in the source code
+besides source code cnn was used to detect hand overface hof gestures and facial expressions of students to identify di cult concepts students are facing with accuracy
+the growing use of deep learning algorithms results from the advancement in computational capabilities
+deep learning models not only help researchers further explore existing problems but also broaden the research landscape ering new computational capabilities to extract information from more complex data sources images and videos
+moreoverthe expansion of llms is leading to thorough investigations of tasks previously unexplored researchers
+explainable ai explainable ai is recently emerging subeld of ai referring to the ability of ai systems to provide clear and understandable explanations for their decisions or recommendations in educational settings
+this is particularly important in ai driven educational tools such as intelligent tutoring systems or personalized learning platforms
+while explainable ai was only employed in two studies it is worth looking at them due to their distinct characteristics from the former methodologies discussed in the previous paragraphs
+the goal of explainable ai is to produce outputs that can be understood and interpreted humans
+as result the literature employing this technique was recent
+luca and chen proposed an explainable ai framework based on calculus and hoare logic to automatically analyze students source code calculate grades and provide feedback to students
+ricojuan
+integrated an explainable ai model to the online judge systems to provide feedback based on the submitted source code beyond the result from the unit testing
+numerous machine learning algorithms have been proposed and explored to support the teaching and learning of computer programming courses
+while traditional machine learning algorithms remained relevant in the eld researchers have been investigating the use of modern techniques such as deep learning and explainable ai in several settings
+this change in methodologies is driven the advancement in computational capabilities allowing researchers to explorenew applications and investigate new data sources that can be utilized these machine learning algorithms
+rq
+what bene ts can ai and ml er to both teachers and students in computer programming courses
+the fourth and last research question of this systematic review naturally follows the previous three research questions
+with the growing number of research studies focusing on the utilization of ai and ml in computer programming education the question of practical bene ts that these technologies can bring to instructors and learners is becoming more crucial
+if the bene ts ered these technologies are smaller than the costs of implementing them the classroom may be better not investing in these technologies
+since both instructors and students arethe main stakeholders in this context the bene ts should be considered from both perspectives
+bene ts to instructors instructors play an important role in computer programming education ensuring students receive su cient preparation for their subsequent courses and their future
+with higher number of students enrolled in programming courses the workload for the instructor also increases
+thus the introduction of tools that can be implemented to help the instructors achieve their course objectives will play pivotal role in the course
+regarding the articles retrieved in this review many applications are centered around the instructors
+while several studies did not quantitatively comparethe performance between the machine learning models with the instructors performance qualitative evaluation of the proposed models was usually included in the paper
+considering the instructors perspective integrating machine learning methods in the classroom provides two bene ts faster completion of mundane tasks and better focus on creative tasks
+in the context of teaching computer programming mundane tasks do not mean tasks that provide little to no value to the course
+in contrast these tasks contribute signi cantly to the courses success
+however they aretime consuming and usually involve repetitive actions
+examples of such tasks are grading assignments and providing feedback
+while both tasks allow instructors to assess students knowledge thoroughly and serve as touch point for both parties to exchange their opinions on the assignment it takes lot of time to carefully assess submissions from every student and give meaningful feedback
+this situation is further exacerbated in introductory courses wherethe number of students is usually high
+recall that assignment grading and feedback generation arethe top two research topics in the assessment and feedback category thereare and seven research papers on assignment grading and feedback generation respectively
+this suggests that these two topics have been common pain points of the instructors
+since these topics have been widely studied several approaches have been proposed to help instructors perform these tasks easier
+one approach to streamline these mundane tasks is to highlight relevant information to the instructor so they can spend their time ciently
+for instance one can distinguish submissions that need further manual inspection uncompilable programs that have similar structureto the correct code while disregarding submissions that do not angelovski
+automatically comparing students submissions with the correct code is also employed in acuna and bansal and arhandi
+another approach is to let the machine take overthe task from the instructor
+for instance the automatic assessment system proposed ainapureet
+takes di erent data unit testing results time complexity source code errors etc into consideration in the grading process
+another example of this approach is the ap coach developed duong
+which automatically extracts the programs structureand generates corresponding feedback to the user
+freeing up instructors time from repetitive tasks they can dedicate moretime to creative work
+the key di erence between these tasks and the mundane ones mentioned earlier is that the time spent on creative tasks is used for generating ideas and nding solutions rather than carrying out repetitive actions
+for example tasks such as creating lesson plans and identifying at risk students are considered creative because they call for instructors to carefully consider their ideas and then execute the tasks based on their ideas
+before creating their lesson plan instructors need to rst align their course objectives with the program objectives
+subsequently they can craft their course to ensurethat it aligns with the program objectives and captivates the students interests
+similarly instructors need to devise an ective approach to computers and education artificial intelligence manorats tuarob ands pongpaichet identifying underperforming students before gathering data and implementing the solution
+while some creative tasks such as identifying at risk students have been studied for many years research on other creative tasks such as developing lesson plans has just been recently explored thanks to the advancement of computational capabilities in deep learning algorithms and llms
+one of the common themes in identifying at risk students is to identify such students earlier in the course because instructors can spend moretime and resources to aid those students
+the natureof this problem poses challenge to the classi cation model as therewill be fewer data points to train the model
+however many studies have overcome this problem and can correctly identify low performing students in the early stage of the course buschetto macarini nabil
+one example of the utilization of deep learning models on creative tasks is knowledge tracing
+with deep learning the instructor can track students knowledge acquisition as well as predict their responses to open ended questions liu
+with the introduction of llms their generative capabilities have been explored on tasks that have been traditionally manually completed the instructor
+for instance chatgpt has been explored in several tasks ranging from developing lesson plans generating questions and acting as chatbot with desirable performance rahman watanobe
+moreoverthe process of mapping course outcomes co and program outcomes po can be enhanced with the help of the transformer based models sengupta das
+bene ts to learners in classroom if the instructor is seen as provider then the student is receiver
+the instructor imparts knowledge and trains students on speci skills and students acquirethis knowledge and these skills throughout the course
+due to the di culty of programming for many students along with large number of students in course not every student will receive the necessary assistance every time
+in this situation solely expanding the instructors capabilities may not be enough to provide the required support to every student
+it is critical to er individually tailored support to help students navigate through the course easily
+the bene ts that students can gain from machine learning are twofold access to timely assistance and personalized learning experience
+it is common for programming students to seek help on speci issues from the syntax of the programming language to the problemsolving approach for an assignment
+while students can search for resources on the internet or ask the instructor directly they may not receive the answers they need in timely manner
+for example students who have just started learning programming may not know how to ectively search for answers on the internet
+additionally thereis often delay in the instructors response
+consequently they may remain stuck with the same problem until they can gureit out themselves or until they nally receive the answer from the internet or the instructor
+machine learning can provide timely assistance to the student without the need for the instructors intervention
+one of the most apparent examples of this is virtual assistants
+natural language processing techniques are heavily utilized these assistants
+for instance coding tutor chatbot developed hobert can automatically assess students source code and also answer openended questions
+recently literaturehas used transformer models in these assistants
+for example implementing chatgpt as virtual peerto peer instruction model can enhance student performance dos santos and cury
+besides virtual assistants llms can be implemented to provide hints based on students source code roest
+di erent students have di erent levels of understanding of di erent topics as well as di erent learning styles
+implementing the same instruction material and the same exercise may not be able to target every topic that each student wants to improve
+for instance student may be able to complete an assignment on iterations with ease and need moredi cult iterations exercises
+if thereis only one set of exercises thereis no room to further challenge this student
+even if this student achieves the learning objective of iterations more advanced exercises would sharpen their conceptual understanding
+the use of machine learning to tackle this issue often provides way to offer personalized experiences to students in several ways
+oftentimes creating personalized learning experience consists of several features
+rathoreet
+serves as clear example of this
+the system assists students in learning computer programming and offers several features including material recommender and chatbot
+students are ranked based on their pro ciency and will receive di erent study materials corresponding to their skill level
+similarly huang
+designs an intelligent teaching system for python programming
+the system provides personalized learning resources as well as programming problems nurturing independent programming thinking
+adewale
+is another example of an intelligent teaching system
+the system combines adaptive content adaptive learning path and context awareness of students into the system to enhance students learning experience
+utilizing arti cial intelligence and machine learning in computer programming education is bene cial to both instructors and learners
+for instructors they can streamline mundane tasks and focus on creative tasks easily and ciently with machine learning
+for learners they can receive timely assistance whenever they want and they can also receive personalized learning based on their current knowledge and their areas to improve
+the fact that the literaturehas covered these two areas reects the equal importance of instructors and learners in the classroom
+while some applications of ai and ml are centered around either instructors or learners their impact will contribute to the courses success whether directly or indirectly
+discussion this systematic review paper covers scholarly articles published between and regarding the application of arti cial intelligence ai and machine learning ml in computer programming education in higher education
+the results from this systematic review provide valuable insights for both researchers and educators who would like to explorethe capabilities of ai and ml in computer programming education
+firstly ai and ml have been extensively utilized across the teaching process indicating its capabilities for end to end instructor support
+while the majority of literaturehas concentrated in the performance monitoring and assessment and feedback the introduction and popularization of large language models llms has expanded the scope of ai applications to course design and classroom implementation enabling and enhancing tasks such as lesson plan development virtual assistant and question generation
+secondly the shift in the research landscape from performance monitoring and assessment and feedback to course design and classroom implementation re ected the growing need for personalized learning and cient classroom management
+this can be observed through the evolution of data sources from students demographic information which were heavily utilized the previous studies to ne grained data such as lms interaction logs and keystroke data which were introduced in recent studies
+lastly the ai applications covered in this systematic review do not only provide bene ts to the instructors but also to the students
+while the aim of this review paper is to coverai applications from the instructors perspectives these applications were designed to support students learning experience
+this re ected the role of instructors in guiding their students throughout the learning journey and ensuring that they successfully meet the learning objectives of the courses
+the ndings of this systematic review have signi cant implications for educational theories and pedagogical practices in computer programming education
+firstly ai applications can support di erentiated instruction suprayogi personalizing content to individual learning styles aligning with theories of personalized learning
+moreover these ai applications can enhance formative assessment praccomputers and education artificial intelligence manorats tuarob ands pongpaichet tices ering real time feedback to students which is related to the principles of learning assessment wiliam
+overall ai and ml tools discussed in this systematic review align with the constructivist learning theories bada olusegun where students iteratively construct their knowledge through interaction with learning resources and feedback
+additionally since the ai and ml technologies enhance ciency in several tasks they also help reduce the cognitive burden on both instructors and students aligning with the cognitive load theory navrat tvarozek
+the aforementioned trends highlights several opportunities for future research
+firstly new applications of ai and ml in classroom implementation and course design categories should be further explored and investigated
+as seen in thereare fewer studies on course design and classroom implementation categories than in assessment and feedback and performance monitoring categories
+thereforeit is necessary for future studies to introduce ai and ml to these categories proposing new applications or enhancing the performance of existing solutions
+for instance with continuous and rapid development of llms one may leverage the work of rahman and watanobe comparing the performance between di erent models or conduct an experiment to evaluate the model ectiveness
+secondly as literature begins to covera wide range of applications that can be implemented in the classroom for all categories future studies should also emphasize the design of end to end machine pipelines that facilitate the teaching and learning computer programming from designing the course structureto evaluating students and monitoring students performance
+since past literature often focused on speci task or small group of tasks developing an end to end pipeline will bring state of the art models from di erent applications together to form complete infrastructurethat can support the classroom in every aspect
+lastly it naturally follows that this infrastructureneed to be implemented and tested in the classroom to evaluate its ectiveness
+these research opportunities will serve as foundation for education institutions researchers and industries in developing computer programming course that need little to no human intervention and thus can be scaled easily
+with increasing number of literature exploring the opportunities to integrate ai and ml in computer programming education this also poses challenges and raises one of the important questions to higher education institutions
+while thereis room for academic misconduct students becker and existing arti cial intelligence generated code aigc detectors do not have desirable performance in di erentiating between human written code and ai generated code pan recent studies have developed more robust model for this task nguyen xu sheng
+however the challenge for higher education institutions is to reconceptualize their roles and responsibilities wherethe learning environment and the education ecosystem utilize moreai and ml technologies
+since the covid pandemic the transformation and adoption of technological tools and platforms was accelerated to accommodate online learning for example moocs webbased learning platforms and videoconferencing tools garc morales
+although the traditional model of higher education beforethe covid pandemic remains undisrupted moocsal imarah shields the mooc market after the pandemic has been of great interest several countries such as bangladesh and india amit
+this raises the needs for higher education institutions to revisit their positioning in the education ecosystem such that they can not only stay relevant to the rising trends of online instructions and ai but also develop new innovations with ai and ml to further enhance their teaching capabilities
+while this systematic review provides comprehensive analysis of ai and ml applications in computer programming education the following limitations should be considered
+firstly the proposed search methodology although rigorous was limited to major databases
+thus it is possible that the search results may excluded relevant studies from other sources
+moreoverthis systematic review exclusively focused on and conference articles published in english between and
+this review does not include articles from other languages or formats such as books and theses
+secondly the selection strategy involved manual screening of articles titles and abstracts potentially introducing subjectivity in the inclusion and exclusion of the studies
+thirdly this review paper limited the scope of the review to higher education excluding primary education and secondary education
+lastly this article retrieved the articles up to april
+this retrieval period may not fully capturethe rapid advancement in ai and ml technologies especially advancements in large language models llms
+since the eld of ai and ml is growing rapidly this systematic review may have not covered the most recent ai technologies in the eld
+future studies should expand this review paper in terms of the review scope to covera broader range of education level as well as more recent advancements in the eld
+conclusions and future directions with the increasing demand for computer programming workforce arti cial intelligence and machine learning technologies have been utilized in several educational and instructional tasks to enhance the teaching and learning of computer programming courses at university levels
+this systematic literature review was conducted to summarize the contemporary landscape of research utilizing machine learning in this speci using the prisma protocol
+the papers included in this systematic review were categorized into four teaching processes namely course design classroom implementation assessment and feedback and performance monitoring
+use cases of machine learning approach in teaching computer programming courses as well as implemented machine learning methods were highlighted focusing on bene ts that machine learning technologies can bring to both instructors and learners
+the main contribution of this systematic review is methodical examination of existing research emphasizing the utilization of arti cial intelligence and machine learning in teaching universitylevel computer programming courses
+this article provides an overview for instructors looking to adopt these intelligent technologies in their classrooms and researchers seeking to develop novel machine learning models in this particular eld
+credit authorship contribution statement pisut manorat writing original draft methodology visualization formal analysis data curation
+suppawong tuarob writing review editing validation supervision project administration funding acquisition conceptualization
+siripen pongpaichet writing review editing validation supervision project administration methodology funding acquisition formal analysis conceptualization
+statements on open data and ethics the data used in this systematic literature review is extracted from publicly accessible databases and scholarly publications
+all sources are appropriately acknowledged in the reference section with detailed citations for each included study
+since this research involves comprehensive analysis of existing literature ethical approval and consent werenot required
+declaration of competing interest the authors declarethat they have no known competing nancial interests or personal relationships that could have appeared to in uence the work reported in this paper
+acknowledgements this research project has been funded university fundamental fund scal year national science research and innovation fund nsrf grant number ff
+computers and education artificial intelligence manorats tuarob ands pongpaichet references acuna bansal
+using programming autograder formative data to understand student growth
+in ieee frontiers in education conference fie pp
+uppsala sweden ieee
+adewale
+agbonifo
+ibam
+makinde
+boyinbode
+ojokoh
+olabode omirin
+olatunjis
+design of personalised adaptive ubiquitous learning system
+interactive learning environments
+ainapureb pise singh
+machine learning based code assessment systems
+in th international conference on contemporary computing and informaticsic pp
+uttar pradesh india ieee
+imarah
+shields
+moocs disruptive innovation and the futureof higher education conceptual analysis
+innovations in education and teaching international
+alzoubi fossati eugenio
+green chen
+predicting students performance and problem solving behavior from ilist log data
+in proceedings of the st international conference on computers in education icce
+amits karim kafy
+mapping emerging massive open online course mooc markets beforeand after covid comparative perspective from bangladesh and india
+spatial information research
+an
+history of instructional media instructional design and theories
+international of technology in education
+ijte
+anand
+rahimans
+ben george huda
+recursive clustering technique for students performance evaluation in programming courses
+in majan international conference mic pp
+muscat ieee
+angelovski stankov jovanov
+demax tool based on an improved model for semiautomatic source code assessment
+in the th international conference on information and education innovations pp
+belgrade serbia acm
+anthony raney
+bayesian network analysis of computer science grade distributions
+in proceedings of the rd acm technical symposium on computer science education pp
+raleigh north carolina usa acm
+anwars butt
+menekse
+utilizing automated sca olding strategies to improve students re ections writing process
+in ieee frontiers in education conference fie pp
+college station tx usa ieee
+arakawa hao deneke cowan wolfmans peterson
+early identi cation of student struggles at the topic level using context agnostic features
+in proceedings of the rd acm technical symposium on computer science education pp
+providence ri usa acm
+arhandi
+firdausi
+andoko
+sultan ahmad qum masykuro
+development of sql similarity with multiple answer keys for the automated assessment process in the sqlearn application
+in sixth international conference on vocational education and electrical engineering icvee pp
+surabaya indonesia ieee
+au salihin saiful
+performance prediction of learning programming machine learning approach
+in proceedings of the th international conference on computers in education
+azcona smeaton
+targeting at risk students using engagement and ort predictors in an introductory computer programming course
+in
+lavou
+drachsler
+verbert
+broisin
+rez sanagust eds data driven approaches in digital education vol
+pp
+cham springer international publishing
+aziz
+ismail
+ahmad
+mining students academic performance
+bada oluseguns
+constructivism learning theory paradigm for teaching and learning
+international of research method in education
+bahrehvar moshirpour
+agile teaching automated student support and feedback generation
+in ieee frontiers in education conference fie pp
+college station tx usa ieee
+baker
+yacef
+the state of educational data mining in review and future visions zenodo
+barbosa
+costa
+brito
+adaptive clustering of codes for assessment in introductory programming courses
+in
+nkambou
+azevedo
+vassileva eds intelligent tutoring systems vol
+pp
+cham springer international publishing
+beck
+jean mohammadi aragh archibald jones
+barton
+real time metacognition feedback for introductory programming using machine learning
+in ieee frontiers in education conference fie pp
+san jose ca usa ieee
+becker
+denny finnie ansley luxton reilly prather santos
+programming is hard or at least it used to be educational opportunities and challenges of ai code generation
+in proceedings of the th acm technical symposium on computer science education
+pp
+toronto on canada acm
+behera matthew keidel vangorp fang cannings
+associating facial expressions and upper body gestures with learning tasks for enhancing intelligent tutoring systems
+international of arti cial intelligence in education
+orgs
+bond dirkin
+what models are instructional designers using today
+of applied instructional design
+jbkd buschetto macarini
+cechinel batista machado
+faria culmant ramos munoz
+predicting students success in blended learning evaluating di erent interactions inside learning management systems
+applied sciences
+app
+carter
+hundhausen
+adesope
+the normalized programming state model predicting student performance in computing courses based on programming behavior
+in proceedings of the eleventh annual international conference on international computing education research pp
+omaha nebraska usa acm
+chang wang hui
+towards an automatic approach for assessing program competencies
+in lak th international learning analytics and knowledge conference pp
+online usa acm
+chen chen lin
+arti cial intelligence in education review
+ieee access
+access
+chiheb boumahdi bouarfa boukraa
+predicting students performance using decision trees case of an algerian university
+in international conference on mathematics and information technology icmit pp
+adrar ieee
+clow
+an overview of learning analytics
+teaching in higher education
+combs
+automated code assessment for education review classi cation and perspectives on techniques and tools
+software
+software
+costa
+fonseca santana
+de ara jo
+rego
+evaluating the ectiveness of educational data mining techniques for early prediction of students academic failurein introductory programming courses
+computers in human behavior
+chb
+cretu
+ho
+the impact of covid on educational research bibliometric analysis
+sustainability
+su
+demidova
+sovietov
+andrianova
+demidova
+anomaly detection in student activity in solving unique programming exercises motivated students against suspicious ones
+data
+data
+dos santos
+cury
+challenging the con rmation bias using chatgpt as virtual peer for peer instruction in computer programming education
+in ieee frontiers in education conference fie pp
+college station tx usa ieee
+doughty wan bompelli qayum wang zhang zheng doyle sridhar agarwal bogart keylor kultur savelka sakr
+comparative study of ai generated gpt and human crafted mcqs in programming education
+in proceedings of the th australasian computing education conference pp
+sydney nsw australia acm
+duong
+shar
+shankararaman
+ap coach formative feedback generation for learning introductory programming concepts
+in ieee international conference on teaching assessment and learning for engineering tale pp
+hung hom hong kong ieee
+edwards leinonen hellas
+study of keystroke data in two contexts written language and programming language in uence predictability of learning outcomes
+in proceedings of the st acm technical symposium on computer science education pp
+portland or usa acm
+erickson
+identifying at risk computer science students early in semester utilizing data driven models
+in international conference on computational science and computational intelligence csci pp
+las vegas nv usa ieee
+farghaly
+el kafrawy
+programmer performance prediction with cognitive tests granular approach
+in international symposium on networks computers and communications isncc pp
+doha qatar ieee
+feklistova luik lepp
+clusters of programming exercises di culties resolvers in mooc
+in proceedings of the th european conference on learning acpi
+freiremor
+combining similarity metrics with abstract syntax trees to gain insights into how students program
+garc morales
+garrido moreno mart rojas
+the transformation of higher education after the covid disruption emerging challenges in an online learning scenario
+frontiers in psychology article
+fpsyg
+gitinabard heckmans lynch gao barnes
+analysis of student pair teamwork using github activities
+guerrero higueras matell olivera esteban costales fern ndez llamas rodr guez sedano ngel conde
+model for evaluating student performance through their interaction with version control systems
+ceur workshop proceeding
+gupta kanade shevades
+neural attribution for semantic buglocalization in student programs
+haddaway
+page
+pritchard
+mcguinness
+prisma an package and shiny app for producing prisma compliant ow diagrams with interactivity for optimised digital transparency and open synthesis
+campbell systematic reviews article
+cl
+heo jeong choi lee
+referent transformer based feedback generation using assignment information for programming course
+in ieee acm th international conference on software engineering software engineering education and training icse seet pp
+melbourne australia ieee
+hern ndez blancoa herrera flores toms navarro colorado
+systematic review of deep learning approaches to educational data mining
+complexity
+computers and education artificial intelligence manorats tuarob ands pongpaichet hoberts
+say hello to coding tutor
+design and evaluation of chatbot based learning system supporting students to learn to program
+hoq shi leinonen babalola lynch price akram
+detecting chatgpt generated code submissions in cs course using machine learning models
+in proceedings of the th acm technical symposium on computer science education
+pp
+portland or usa acm
+chen nguyen dow hsueh liu
+exploring timerelated micro behavioral patterns in python programming online course
+of information science and engineering article
+jise
+huang
+lu
+yangs
+ects of arti cial intelligence enabled personalized recommendations on learners learning engagement motivation and outcomes in ipped classroom
+computers and education article
+compedu
+huang zhao qiang hou ren sunh
+the reform and exploration of intelligent python language teaching
+in th international conference on computer science education iccse pp
+lancaster united kingdom ieee
+huang
+yona an intelligence question answering system based on arti cial intelligence
+in th international conference on intelligent computing and humancomputer interaction ichci pp
+guangzhou china ieee
+jamjoom alabdulkreem hadjouni karim qarh
+early prediction for at risk students in an introductory programming course based on student self cacy
+informatica
+inf
+jiang wu yin zhang
+knowledge tracing within single programming practice using problem solving process data
+ieee transactions on learning technologies
+tlt
+kadar abdul wahab othman shamsuddin mahlans
+study of di culties in teaching and learning programming systematic literature review
+international of academic research in progressive education and development
+ijarped
+kantharaju alderfer zhu char smith ontanons
+modeling player knowledge in parallel programming educational game
+ieee transactions on games
+tg
+karagiannis satratzemi
+finding an ective data mining algorithm for automatic detection of learning styles
+in proceedings of the th european conference on learning acpi
+kerschbaumer steinmaurer tl
+code driven exploration of key language concepts in cs class
+in
+auer
+tsiatsos eds smart mobile communication arti cial intelligence vol
+pp
+cham springer nature switzerland
+keuning jeuring heeren
+towards systematic review of automated feedback generation for programming exercises
+in proceedings of the acm conference on innovation and technology in computer science education pp
+arequipa peru acm
+khan mamari abdulsalam abdulsalam khansuri iqbal maliks ahmad
+machine learning classi cation application to identify ine cient novice programmers
+in
+badioze zaman
+smeaton
+shihs
+velastin
+terutoshi
+rgensen
+aris
+ibrahim eds advances in visual informatics vol
+pp
+cham springer international publishing
+khan sadiri ahmad
+jabeur
+tracking student performance in introductory programming means of machine learning
+in th mec international conference on big data and smart city icbdsc pp
+muscat oman ieee
+koutcheme sarsas leinonen haaranen hellas
+evaluating distance measures for program repair
+in proceedings of the acm conference on international computing education research pp
+chicago il usa acm
+krishna kishorek
+venkatramaphanikumars alekhyas
+prediction of student academic progression case study on vignan university
+in international conference on computer communication and informatics pp
+coimbatore india ieee
+krouska troussas sgouropoulou
+applying genetic algorithms for recommending adequate competitors in mobile game based learning environments
+in
+kumar
+troussas eds intelligent tutoring systems vol
+pp
+cham springer international publishing
+kumars
+chowdary
+venkatramaphanikumars kishorek
+model tree in predicting student performance case study
+in ieee international conference on recent trends in electronics information communication technology rteict pp
+bangalore india ieee
+kurilovas
+advanced machine learning approaches to personalise learning learning analytics and decision making
+behaviour information technology
+kuruppu tharmaseelan silva arachchillage manathunga reyals kodagoda jayalath
+source code based approaches to automate marking in programming assignments
+in proceedings of the th international conference on computer supported education scitepress science and technology publications online streaming select country pp
+lavbi matek zrnec
+recommender system for learning sql using hints
+interactive learning environments
+leinonen longi klami vihavainen
+automatic inference of programming performance and experience from typing patterns
+in proceedings of the th acm technical symposium on computing science education pp
+memphis tennessee usa acm
+li ge zhao an
+modeling and analysis of learners emotions and behaviors based on online forum texts
+computational intelligence and neuroscience
+liaos
+zingaro thai alvarado griswold
+porter
+robust machine learning technique to predict low performing students
+acm transactions on computing education
+liu wang baraniuk lan
+open ended knowledge tracing for computer science education
+in proceedings of the conference on empirical methods in natural language processing association for computational linguistics abu dhabi united arab emirates pp
+liu castellanos wiese magana
+exploring machine learning methods to identify patterns in students solutions to programming assignments
+in ieee frontiers in education conference fie pp
+college station tx usa ieee
+liu zhu gao
+personalized programming guidance based on deep programming learning style capturing
+in
+hong
+kanaparan eds computer science and education
+computer science and technology vol
+pp
+singapore springer nature singapore
+lobanov bryksin shpilman
+automatic classi cation of error types in solutions to programming assignments at online learning platform
+in
+isotani
+mill
+ogan
+hastings
+mclaren
+luckin eds arti cial intelligence in education vol
+pp
+cham springer international publishing
+longi leinonen nygren salmi klami vihavainen
+identi cation of programmers from typing patterns
+in proceedings of the th koli calling conference on computing education research pp
+koli finland acm
+luca
+chen
+explainable ai for work ow veri cation in viple
+of arti cial intelligence and technology
+jait
+malik wu vasavada song coots mitchell goodman piech
+generative grading near human level accuracy for automated feedback on richly structured problems arxiv
+matetic
+mining learning management system data using interpretable neural networks
+in international convention on information and communication technology electronics and microelectronics mipro pp
+opatija croatia ieee
+matsrostefanos sciarrone
+monitoring programming styles in massive open online courses using source embedding
+in th international conference information visualisation iv pp
+vienna austria ieee
+mcbroom je ries koprinska yacef
+mining behaviours of students in autograding submission system logs
+in proceedings of the th international conference on educational data mining
+mcbroom yacef koprinska curran
+data driven method for helping teachers improve feedback in computer programming automated tutors
+in
+penstein ros
+mart nez maldonado
+hoppe
+luckin
+mavrikis
+porayska pomsta
+mclaren
+du boulay eds arti cial intelligence in education vol
+pp
+cham springer international publishing
+mehmood abid farooq
+nawaz
+curriculum teaching and learning and assessments for introductory programming course
+ieee access
+access
+mo ina lazar bratko
+identifying typical approaches and errors in prolog programming with argument based machine learning
+expert systems with applications
+eswa
+nabil seyam abou elfetouh
+prediction of students academic performance based on courses grades using deep neural networks
+ieee access
+access
+naseem chaudhary sharma lal
+using ensemble decision tree model to predict student dropout in computing science
+in ieee asia paci conference on computer science and data engineering csde pp
+melbourne australia ieee
+navrat tvarozek
+online programming exercises for summative assessment in university courses
+in proceedings of the th international conference on computer systems and technologies pp
+ruse bulgaria acm
+nguyen
+di roccoj di sipio rubei di ruscio di penta
+gptsnier codebert based classier to detect source code written chatgpt
+the of systems and software article
+jss
+ochoa
+adaptive multilevel clustering model for the prediction of academic risk
+in xi latin american conference on learning objects and technology laclo pp
+san carlos alajuela costa rica ieee
+page
+mckenzie
+bossuyt
+boutron ho mann
+mulrow
+shamseer tetzla
+akl
+brennans
+chou glanville grimshaw
+hr bjartsson lalu
+li loder
+mayo wilson mcdonalds
+moher
+the prisma statement an updated guideline for reporting systematic reviews
+bmj
+bmj
+pan
+chok
+wong
+shin
+poon
+yang chong
+lo lim
+assessing ai detectors in identifying ai generated computers and education artificial intelligence manorats tuarob ands pongpaichet code implications for education
+in proceedings of the th international conference on software engineering software engineering education and training pp
+lisbon portugal acm
+pereira
+fonsecas
+oliveira
+cristea
+bellhauser rodrigues oliveira
+isotanis carvalho
+explaining individual and collective programming students behavior interpreting black box predictive model
+ieee access
+access
+pereira
+junior
+rodriguez toda oliveira
+cristea
+oliveira
+carvalho
+fonsecas
+alamri isotanis
+recommender system based on ort towards minimising negative ects and maximising achievement in cs learning
+in
+cristea
+troussas eds intelligent tutoring systems vol
+pp
+cham springer international publishing
+pereira
+oliveira cristea fernandes silva aguiar alamri alshehri
+early dropout prediction for programming courses supported online judges
+in
+isotani
+mill
+ogan
+hastings
+mclaren
+luckin eds arti cial intelligence in education vol
+pp
+cham springer international publishing
+pereira
+oliveira rodrigues cabral oliveira carvalho gasevic cristea dermeval mello
+evaluation of hybrid ai human recommender for cs instructors in real educational scenario
+in
+viberg
+jivet
+mu oz merino
+perifanou
+papathoma eds responsive and sustainable educational futures vol
+pp
+cham springer nature switzerland
+pereira
+pires fonsecas
+oliveira
+carvalho
+oliveira
+cristea
+towards human ai hybrid system for categorising programming problems
+in proceedings of the acm technical symposium on computer science education pp
+virtual event usa acm
+petkovic sosnick perez huangs todtenhoefer okada aroras sreenivasen flores dubeys
+setap software engineering teamwork assessment and prediction using machine learning
+in ieee frontiers in education conference fie proceedings pp
+madrid spain ieee
+plaza araujo pez ostenero mart nez romo
+automatic recommendation of forum threads and reinforcement activities in data structureand programming course
+applied system innovation
+asi
+poon
+extracting access patterns with hierarchical latent tree analysis an empirical study on an undergraduate programming course
+in
+seki
+nguyen
+huynh
+inuiguchi eds integrated uncertainty in knowledge modelling and decision making vol
+pp
+cham springer international publishing
+qin sung li hu he
+scg fbs code grading model for students program in programming education
+in th international conference on machine learning and computing pp
+shenzhen china acm
+qu li wu zhang zhu
+predicting student performance and de ciency in mastering knowledge points in moocs using multitask learning
+entropy
+quille vidal meli nolan mooney
+evolving towards trustworthy aied model to predict at risk students in introductory programming courses
+in proceedings of the conference on human centered arti cial intelligence education and practice pp
+dublin ireland acm
+rahman
+watanobe
+chatgpt for education and research opportunities threats and strategies
+applied sciences
+app
+rahman
+watanobe rage
+nakamura
+novel rule based online judge recommender system to promote computer programming education
+in
+fujita
+selamat
+lin
+ali eds advances and trends in arti cial intelligence
+from theory to practice vol
+pp
+cham springer international publishing
+raju
+gaayathrec deepthi
+madhuri maheswari
+prediction of students performance for multi class problem using na ve bayes classier
+international of innovative technology and exploring engineering
+rathorea
+sharma massoudi
+personalized engineering education model based on arti cial intelligence for learning programming
+in th international conference on computing communication and security icccs pp
+las vegas nv usa ieee
+rezende souza zampirolli kobayashi
+convolutional neural network applied to code assignment grading
+in proceedings of the th international conference on computer supported education scitepress pp
+heraklion crete greece science and technology publications
+richards hunt
+investigating the applicability of the normalized programming state model to bluej programmers
+in proceedings of the th koli calling international conference on computing education research pp
+koli finland acm
+ricojuan
+nchez cartagena
+valero mas
+gallego
+identifying student pro les within online judge systems using explainable arti cial intelligence
+ieee transactions on learning technologies
+tlt
+roest keuning jeuring
+next step hint generation for introductory programming using large language models
+retrieved from arxiv
+rubio manzano lermanda senocea martinez araneda vidal castro segura navarrete
+fuzzy linguistic descriptions for execution trace comprehension and their application in an introductory course in arti cial intelligence
+of intelligent fuzzy systems
+jifs
+sagala
+permais
+gunawan
+barus
+meriko
+predicting computer science students performance using logistic regression
+in th international seminar on research of information technology and intelligent systems isriti pp
+yogyakarta indonesia ieee
+saini mussbacher guo
+kienzle
+teaching modelling literacy an arti cial intelligence approach
+in acm ieee international conference on model driven engineering languages and systems companion models pp
+munich germany ieee
+saoban rimcharoens
+identifying an original copy of the source codes in programming assignments
+in th international joint conference on computer science and software engineering jcsse pp
+chonburi thailand ieee
+sarsas denny hellas leinonen
+automatic generation of programming exercises and code explanations using large language models
+in proceedings of the acm conference on international computing education research volume acm lugano and virtual event switzerland pp
+sarsas leinonen koutcheme hellas
+speeding up automated assessment of programming exercises
+in proceedings of the conference on united kingdom ireland computing education research pp
+dublin ireland acm
+senguptas das
+automated mapping of course outcomes to program outcomes using natural language processing and machine learning
+in ieee rd applied signal processing conference aspcon pp
+india ieee
+sheshadri gitinabard lynch
+barnes heckmans
+predicting student performance based on online study habits study of blended courses
+in proceedings of the th international conference on educational data mining
+shresthas pokharel
+machine learning algorithm in educational data
+in arti cial intelligence for transforming business and society aitb pp
+kathmandu nepal ieee
+silva
+carvalho
+silla
+clustering based computational model to group students with similar programming skills from automatic source code analysis using novel features
+ieee transactions on learning technologies
+tlt
+singh srikants aggarwal
+question independent grading using machine learning the case of computer program grading
+in proceedings of the acm sigkdd international conference on knowledge discovery and data mining pp
+san francisco california usa acm
+singh singh rawal
+feature extraction model to identify at risk level of students in academia
+in international conference on information technology pp
+bhubaneswar india ieee
+skalka drlik
+automated assessment and microlearning units as predictors of at risk students and students outcomes in the introductory programming courses
+applied sciences
+app
+somasundaram
+kiruthika gowsalya hemalatha philips
+determination of competency of programmers classi cation and ranking using ahp
+in ieee international conference on electro information technology eit pp
+dekalb il usa ieee
+speths mei ner beckers
+investigating the use of ai generated exercises for beginner and intermediate programming courses chatgpt case study
+in ieee th international conference on software engineering education and training csee pp
+tokyo japan ieee
+srikants aggarwal
+system to grade computer programming skills using machine learning
+in proceedings of the th acm sigkdd international conference on knowledge discovery and data mining pp
+new york new york usa acm
+stankov jovanov madevska bogdanova gusev
+new model for semiautomatic student source code assessment
+international of computing and information technology
+cit
+stefaniak xu
+an examination of the systemic reach of instructional design models systematic review
+techtrends
+suprayogi
+valcke godwin
+teachers and their implementation of di erentiated instruction in the classroom
+teaching and teacher education
+tate
+takhar aggarwal
+grading uncompilable programs
+proceedings of the aaai conference on arti cial intelligence
+aaai
+tanuar heryadi lukas
+gaol
+using machine learning techniques to earlier predict students performance
+in indonesian association for pattern recognition international conference inapr pp
+jakarta indonesia ieee
+terada watanobe
+code completion for programming education based on recurrent neural network
+in ieee th international workshop on computational intelligence and applications iwcia pp
+hiroshima japan ieee
+tharmaseelan manathunga reyals kasthurirathna thurairasa
+revisit of automated marking techniques for programming assignments
+in ieee global engineering education conference educon pp
+vienna austria ieee
+thomas stopera frank bolton simha
+stochastic tree based generation of program tracing practice questions
+in proceedings of the th acm technical symposium on computer science education pp
+minneapolis mn usa acm
+computers and education artificial intelligence manorats tuarob ands pongpaichet triayudi widyarto
+kamelia iksal sumiatis
+clg clustering for dropout prediction using log data clustering method
+iaes international of arti cial intelligence
+ijai pp
+troussas krouska tselenti kardaras
+barbounakis
+enhancing personalized educational content recommendation through cosine similarity based knowledge graphs and contextual signals
+information
+info
+uchiyamas kubo washizaki fukazawa
+detecting design patterns in object oriented program source code using metrics and machine learning
+of software engineering and applications
+jsea
+ulloa cazarez
+pez mart abran ez rquez
+prediction of online students performance means of genetic programming
+applied arti cial intelligence
+veerasamy
+laakso
+souza
+formative assessment tasks as indicators of student engagement for predicting at risk students in programming courses
+informatics in education
+infedu
+veerasamy
+laakso
+souza salakoski
+predictive models as early warning systems bayesian classi cation model to identify at risk students of programming
+in
+araied intelligent computing vol
+pp
+cham springer international publishing
+verma udhayanan shankar
+kn chakrabartis
+sourcecode similarity measurement syntax tree ngerprinting for automated evaluation
+in the rst international conference on ai ml systems pp
+bangalore india acm
+vives cabezas vives
+reyes
+aquino ndor
+altamiranos
+prediction of students academic performance in the programming fundamentals course using long short term memory neural networks
+ieee access
+access
+vujo evi jani nikoli to kuncak
+softwareveri cation and graph similarity for automated evaluation of students assignments
+information and software technology
+infsof
+wang
+cient generation of text feedback in object oriented programming education using cached performer revision
+machine learning with applications article
+mlwa
+wangs han wu hu
+modeling student learning outcomes in studying programming language course
+in seventh international conference on information science and technology icist pp
+da nang vietnam ieee wiliam
+what is assessment for learning
+studies in educational evaluation
+stueduc
+wong
+poon
+tang
+yu
+lee
+automatic generation of matching rules for programming exercise assessment
+in
+lee
+wangs
+cheung
+au
+li eds technology in education
+innovations for online teaching and learning vol
+pp
+singapore springer singapore
+wu fa wu tan chang gao weng
+research on the construction of intelligent programming platform based on ai generated content
+in the th international conference on education technology and computers pp
+barcelona spain acm
+xu liu cao huang liu qians liu wu dong qiu
+qiu hua su wu xu han fu yin liu
+zhang
+arti cial intelligence powerful paradigm for scienti research
+the innovation article
+xinn
+xu sheng
+detecting ai generated code assignments using perplexity of large language models
+proceedings of the aaai conference on arti cial intelligence
+aaai
+yasaswi kailashs chilupuri purinis jawahar
+unsupervised learning based approach for plagiarism detection in programming assignments
+in proceedings of the th innovations in software engineering conference pp
+jaipur india acm
+yoo kim
+can online discussion participation predict group project performance
+investigating the roles of linguistic features and participation patterns
+international of arti cial intelligence in education
+orgs
+yoshimura sakamoto washizaki fukazawa
+wojr recommendation system for providing similar problems to programming assignments
+applied system innovation
+asi
+yuso najib bin fathi
+evaluation of clustering methods for student learning style based neuro linguistic programming
+international of engineering and technology
+ijet
+zhao
+research on application of personalized recommendation technology in adaptive learning system based on java programming
+in international conference on automation robotics and computer engineering icarce pp
+wuhan china ieee

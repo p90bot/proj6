@@ -1,0 +1,14 @@
+computers and education artificial intelligence available online april published ltd
+this is an open access article underthe creativecommons licenses
+contents lists available at computers and education arti cial intelligence computers and education arti cial intelligence arti cial intelligence in computer programming education systematic literature review pisutmanorat suppawongtuarob siripenpongpaichet faculty of information and communication technology university nakhon pathom thailand keywords arti cial intelligence machine learning computer programming education systematic literature reviewthe demand for skilled programmers and the increasing complexity of coding skills have led to rise in the adoption of arti cial intelligence ai and machine learning ml technologies in computer programming education
+previous research has explored the potential of ai in aspects such as grading assignments generating feedback detecting plagiarism and identifying at risk students but thereis lack of systematic reviews focused on ai powered teaching processes in computer programming classes
+to provide more comprehensive understanding of ai and ml role in computer programming education this systematic review examines wider range of applications across the entire pedagogical process
+analyzing relevant research papers published between and this review ers an overview of ai and ml tools and techniques used in various educational contexts
+aligned with instructional design models the reviewed literatureis categorized into four key areas course design classroom implementation assessment and feedback and performance monitoring
+this systematic review not only highlights the practical tools available to instructors but also identies research trends and potential areas for future exploration in the eld of computer programming education
+introduction while computer programming is one of the foundational skills in several disciplines many learners the subject challenging
+challenges faced in introductory programming courses come from several angles natureof programming language students and instructors kadar
+while the standardization of curriculum and adoption of programming languages with simple syntax can facilitate the process of acquiring programming knowledge appropriate design of assessment rubrics for novice programmers also plays crucial role in ensuring that students not only produce functionally correct code but also adhereto appropriate code conventions mehmood
+arti cial intelligence ai refers to the reproduction of human behaviors and human intelligence such as perceiving learning and predicting in system or machine xu
+the education sector has been exploring the integration of ai technologies in performing administrative tasks assisting instructional duties and enhancing learning chen
+machine learning ml subeld of ai inherently di ers from rule based ai that requires explicit programming
