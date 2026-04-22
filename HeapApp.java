@@ -34,6 +34,12 @@ else {
 
 public void heap_item_remove(E item){
    if( contains(item)) {
+      int index = indexOf(item);
+      set(index, get(size()-1));
+      remove(size()-1);
+      heapfy(index);
+
+
       // locate the item’s position, replace it 
       // with the last element in the heap, and 
       // then restore the heap property by calling heapify().
@@ -42,6 +48,21 @@ public void heap_item_remove(E item){
 
 
 public void heapfy(int p){
+   int left = 2 * p + 1;
+   int right = 2 * p + 2;
+   int smallest = p;
+   if (left < size() && get(left).compareTo(get(smallest)) < 0) {
+       smallest = left;
+   }
+   if (right < size() && get(right).compareTo(get(smallest)) < 0) {
+       smallest = right;
+   }
+   if (smallest != p) {
+       E temp = get(p);
+       set(p, get(smallest));
+       set(smallest, temp);
+       heapfy(smallest);
+   }  
 // Assume the heap is a min-heap (parent must be ≤ children).
 // Compare the current node (p) with its children (if they exist).
 // If the heap property is violated, swap the parent with the appropriate child:
@@ -52,6 +73,14 @@ public void heapfy(int p){
 }
  
 public String sorted_out(){
+   String s = "";
+   while(size()>0){
+      s+=get(0)+" ";
+      heap_item_remove(get(0));
+   }
+   return s;
+
+   
 // repeatedly remove the root element (0), 
 // append it to the result string, and 
 // restore the heap property using
@@ -59,6 +88,9 @@ public String sorted_out(){
 }
 
 public void heap_item_add(E item){
+   add(item);
+   surfacing(size()-1);
+   
 // To insert a new element into a heap, 
 // place it at the end of the heap and 
 // then repeatedly swap it with its parent 
